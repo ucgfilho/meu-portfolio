@@ -13,4 +13,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://ubirajara-filho-portfolio.vercel.app/sitemap.xml
+Sitemap: https://ubirajara-filho.com.br/sitemap.xml

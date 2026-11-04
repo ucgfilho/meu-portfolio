@@ -110,6 +110,18 @@
     "current": "Present",
     "items": [
       {
+        "company": "Port Louis",
+        "role": "Junior Backend Developer I",
+        "location": "Remote",
+        "period": "Jun/2026 – Aug/2026 (3 months)",
+        "isCurrent": false,
+        "responsibilities": [
+          "Increased automated coverage of public agencies by approximately 35% by developing and enhancing more than 15 automation workflows for issuing, capturing, and reading certificates, payment slips, invoices, and queries in a C#, .NET, and TypeScript ecosystem, integrating portals such as TJRS, TRF1, TRF5, MPT, MPMT, TCU, CETESB, SEMAE, and SAESA SCS.",
+          "Structured the C# orchestration layer responsible for audit distribution and task lifecycle management, implementing retry controls, SQS queue management, and SQL Server persistence, with JSON-parameterized crawlers and TypeScript readers (Puppeteer, REST APIs, regex, CAPTCHA solving, PDF manipulation, and modal handling), validated by integration tests in local and staging environments executed via AWS Lambda.",
+          "Reduced execution time of specific workflows by up to 23% and decreased failures and manual interventions in automations by 20% to 30%, delivering more than 40 production improvements in the first months of the project across more than 20 components (C# backend services, TypeScript crawlers, and invoice readers), saving an estimated dozens of monthly hours in operations and rework for the team."
+        ]
+      },
+      {
         "company": "CPDS – Centro de Pesquisa e Desenvolvimento de Software",
         "role": "Backend Developer Intern",
         "location": "Hybrid",
