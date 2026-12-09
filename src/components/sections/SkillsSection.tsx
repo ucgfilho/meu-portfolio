@@ -125,12 +125,11 @@ export const SkillsSection = () => {
           </div>
 
           {/* All technologies strip */}
-          <div className="mt-14 pt-8 border-t border-border">
+          <div className="mt-14 pt-8">
             <div className="flex items-center justify-between gap-4 mb-6">
               <p className="text-xs font-medium uppercase tracking-[0.16em] text-muted-foreground">
                 {t("skills.allTechnologies")}
               </p>
-              <span aria-hidden="true" className="flex-1 h-px bg-border" />
             </div>
             <div className="relative overflow-hidden py-3">
               <LogoLoop

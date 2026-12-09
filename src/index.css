@@ -257,6 +257,19 @@
   }
 }
 
+/* Preserve only the internal separators in the skills grid. */
+@layer utilities {
+  *,
+  *::before,
+  *::after {
+    border-color: transparent !important;
+    outline: none !important;
+    --tw-ring-shadow: 0 0 #0000 !important;
+    --tw-ring-offset-shadow: 0 0 #0000 !important;
+    box-shadow: none !important;
+  }
+}
+
 /* ===========================================================================
    Component Classes
    =========================================================================== */
@@ -265,7 +278,7 @@
      Editorial Section Header (Heading + Crisp Bottom Rule)
      --------------------------------------------------------------------------- */
   .section-header-editorial {
-    @apply flex flex-col gap-2.5 pb-4 sm:pb-5 mb-7 sm:mb-10 md:mb-14 border-b border-border-strong/70;
+    @apply flex flex-col gap-2.5 pb-4 sm:pb-5 mb-7 sm:mb-10 md:mb-14;
   }
 
   .section-title {
@@ -274,7 +287,7 @@
 
   /* Legacy compatibility classes */
   .section-header {
-    @apply flex items-center gap-4 mb-12 pb-5 border-b border-border;
+    @apply flex items-center gap-4 mb-12 pb-5;
   }
 
   .section-label {
