@@ -71,13 +71,11 @@ export const ExperienceSection = () => {
 
                   <ul className="space-y-5">
                     {item.responsibilities.map((responsibility, index) => (
-                      <li key={index} className="grid grid-cols-[auto_minmax(0,1fr)] gap-2.5 sm:gap-4 items-baseline">
+                      <li key={index} className="grid grid-cols-[6px_minmax(0,1fr)] gap-3 sm:gap-4 items-start">
                         <span
                           aria-hidden="true"
-                          className="font-mono text-xs font-medium text-muted-foreground select-none"
-                        >
-                          {String(index + 1).padStart(2, "0")}
-                        </span>
+                          className="mt-[0.7em] size-1.5 rounded-full bg-muted-foreground"
+                        />
                         <p className="text-foreground/95 text-base leading-[1.75] max-w-[68ch]">
                           {responsibility}
                         </p>
