@@ -95,12 +95,12 @@ export const SkillsSection = () => {
             <h2 className="section-title">{t("skills.title")}</h2>
           </div>
 
-          {/* Unified Architectural Matrix */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 border-t border-l border-border-strong/70 rounded-lg overflow-hidden">
+          {/* Separators keep each skill category distinct. */}
+          <div className="grid grid-cols-1 gap-px overflow-hidden rounded-lg bg-border-strong/70 md:grid-cols-2 lg:grid-cols-3">
             {skillCategories.map((category) => (
               <div
                 key={category.title}
-                className="border-r border-b border-border-strong/70 p-4 sm:p-6 lg:p-7 bg-surface-container hover:bg-surface-elevated transition-colors duration-200 flex flex-col justify-between gap-6"
+                className="min-w-0 p-4 sm:p-6 lg:p-7 bg-surface-container hover:bg-surface-elevated transition-colors duration-200 flex flex-col justify-between gap-6"
               >
                 {/* Category header */}
                 <div className="flex items-center gap-3">
