@@ -22,20 +22,19 @@ export const ExperienceSection = () => {
   const experienceItems = t("experience.items", { returnObjects: true }) as ExperienceItem[];
 
   return (
-    <section id="experience" className="py-20 md:py-28 relative">
+    <section id="experience" className="py-12 sm:py-20 md:py-28 relative">
       <div className="container mx-auto">
         <div className="max-w-6xl mx-auto">
           {/* Editorial Section Header */}
           <div className="section-header-editorial">
-            <span className="section-index" aria-hidden="true">02 // EXPERIENCE</span>
             <h2 className="section-title">{t("experience.title")}</h2>
           </div>
 
-          <div className="divide-y divide-border">
+          <div className="divide-y divide-border-strong/60">
             {experienceItems.map((item, idx) => (
               <article
                 key={idx}
-                className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 py-10 first:pt-2 last:pb-2"
+                className="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-8 lg:gap-12 py-7 sm:py-10 first:pt-2 last:pb-2"
               >
                 {/* Left Column — Metadata & Organization */}
                 <div className="lg:col-span-4 flex flex-col items-start justify-between gap-4">
@@ -57,7 +56,7 @@ export const ExperienceSection = () => {
                       {item.company}
                     </p>
 
-                    <span className="inline-flex items-center gap-1.5 text-xs text-muted-foreground">
+                    <span className="inline-flex items-center gap-1.5 text-sm text-muted-foreground">
                       <MapPin className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
                       {item.location}
                     </span>
@@ -66,20 +65,20 @@ export const ExperienceSection = () => {
 
                 {/* Right Column — Role & Engineering Impact */}
                 <div className="lg:col-span-8">
-                  <h3 className="text-xl sm:text-2xl font-display font-semibold text-foreground mb-6 pb-4 border-b border-border/70">
+                  <h3 className="text-xl sm:text-2xl font-display font-semibold text-foreground mb-6 pb-4 border-b border-border">
                     {item.role}
                   </h3>
 
                   <ul className="space-y-5">
                     {item.responsibilities.map((responsibility, index) => (
-                      <li key={index} className="grid grid-cols-[auto_1fr] gap-4 items-baseline">
+                      <li key={index} className="grid grid-cols-[auto_minmax(0,1fr)] gap-2.5 sm:gap-4 items-baseline">
                         <span
                           aria-hidden="true"
-                          className="font-mono text-xs text-muted-foreground select-none"
+                          className="font-mono text-xs font-medium text-muted-foreground select-none"
                         >
                           {String(index + 1).padStart(2, "0")}
                         </span>
-                        <p className="text-foreground/90 text-base leading-[1.75] max-w-[68ch]">
+                        <p className="text-foreground/95 text-base leading-[1.75] max-w-[68ch]">
                           {responsibility}
                         </p>
                       </li>

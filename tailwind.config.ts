@@ -21,6 +21,8 @@ export default {
         "./src/components/icons/**/*.{ts,tsx}",
         "./src/components/sections/**/*.{ts,tsx}",
         "./src/components/ui/button.tsx",
+        "./src/components/ui/carousel.tsx",
+        "./src/components/ui/dialog.tsx",
     ],
     prefix: "",
     theme: {

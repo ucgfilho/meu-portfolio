@@ -11,27 +11,26 @@ export const AboutSection = () => {
     const {t} = useTranslation();
 
     return (
-        <section id="about" className="py-20 md:py-28 relative">
+        <section id="about" className="py-12 sm:py-20 md:py-28 relative">
             <div className="container mx-auto">
                 <div className="max-w-6xl mx-auto">
                     {/* Editorial Section Header */}
                     <div className="section-header-editorial">
-                        <span className="section-index" aria-hidden="true">01 // PROFILE</span>
                         <h2 className="section-title">
                             {t("about.title")}
                         </h2>
                     </div>
 
-                    <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
+                    <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-10 lg:gap-14 items-start">
                         {/* Profile Image — 4 Columns */}
                         <div className="lg:col-span-4">
-                            <div className="relative p-2 border border-border bg-surface-container rounded-lg max-w-xs sm:max-w-sm mx-auto lg:mx-0">
-                                <div className="relative overflow-hidden aspect-[3/4] bg-surface rounded-none">
+                            <div className="relative p-2 border border-border-strong bg-surface-container rounded-lg max-w-60 sm:max-w-sm mx-auto lg:mx-0">
+                                <div className="relative overflow-hidden aspect-[3/4] bg-surface rounded-md">
                                     <picture>
                                         <source
                                             type="image/webp"
                                             srcSet="/images/profile-photo-320.webp 320w, /images/profile-photo-540.webp 540w, /images/profile-photo-640.webp 640w"
-                                            sizes="(max-width: 640px) 302px, 368px"
+                                            sizes="(max-width: 639px) 222px, 368px"
                                         />
                                         <img
                                             src="/images/profile-photo.png"
@@ -50,7 +49,7 @@ export const AboutSection = () => {
                         {/* Editorial Bio Content — 8 Columns */}
                         <div className="lg:col-span-8 flex flex-col justify-between space-y-8">
                             {/* Lead Paragraph */}
-                            <p className="text-lg sm:text-xl text-foreground leading-[1.65] font-normal pb-8 border-b border-border max-w-[68ch]">
+                            <p className="text-lg sm:text-xl text-foreground leading-[1.65] font-medium pb-8 border-b border-border max-w-[68ch]">
                                 {t("about.bio1")}
                             </p>
 

@@ -69,23 +69,172 @@
     "title": "Projects",
     "viewMoreGithub": "See more projects on my GitHub",
     "viewGithubButton": "View GitHub",
+    "actions": {
+      "livePlatform": "Open site",
+      "sourceCode": "View repository",
+      "firefoxAddon": "View on Mozilla",
+      "expandPreview": "Enlarge screenshot: {{moduleName}}",
+      "closePreview": "Close screenshot",
+      "prevSlide": "Previous screenshot of {{projectName}}",
+      "nextSlide": "Next screenshot of {{projectName}}"
+    },
+    "labels": {
+      "problem": "Problem",
+      "solution": "How it was built",
+      "stack": "Stack",
+      "modules": "Modules"
+    },
+    "sigdelas": {
+      "name": "SigDelas",
+      "badge": "Among the top placements at Hackathon BTX 2026",
+      "description": "PWA that connects women entrepreneurs in Salvador with tourists and companies during the 2027 Women's World Cup.",
+      "problem": "With the 2027 Women's World Cup at Arena Fonte Nova, tourists and partner companies struggle to find local women-led businesses, especially informal entrepreneurs without corporate registration who are left off standard maps. SigDelas brings them together in an accessible storefront, offers community-validated walking routes, and enables direct B2B hiring.",
+      "solution": "Next.js 16 with Server Components, SQLite isolated per demo session, Zod validation and an ESG dashboard with CSV export.",
+      "hackathonCaption": "The team during the BTX 2026 marathon.",
+      "hackathonPhotoAlt": "SigDelas team together during the Elas em Campo Hackathon at BTX 2026",
+      "modules": [
+        {
+          "title": "Showcase",
+          "caption": "Businesses filtered by neighborhood, category and badges."
+        },
+        {
+          "title": "Routes",
+          "caption": "Walking routes validated by three local entrepreneurs."
+        },
+        {
+          "title": "Management",
+          "caption": "Sales, inventory and business cash kept apart from personal finances."
+        },
+        {
+          "title": "Training",
+          "caption": "Free learning tracks and certificate uploads."
+        },
+        {
+          "title": "ESG panel",
+          "caption": "Company spending on women-led businesses, with a target and CSV export."
+        }
+      ]
+    },
+    "estudae": {
+      "name": "Estudaê",
+      "description": "Platform to organize civil-service exam study from the exam syllabus.",
+      "problem": "Civil-service exam candidates deal with long syllabi and often rely on scattered spreadsheets or rigid schedules that fall apart whenever a day is missed, without connecting study time, practice questions, and reviews. Estudaê turns the syllabus into a continuous study cycle combining a timer, error notebook, spaced reviews, and mock exams in one dashboard.",
+      "solution": "React and Node.js in TypeScript, SQLite or MongoDB, JWT login and sensitive data encrypted with AES-256-GCM.",
+      "modules": [
+        {
+          "title": "Overview",
+          "caption": "Daily goal, study streak and upcoming sessions."
+        },
+        {
+          "title": "Cycle",
+          "caption": "80% core content and 20% foundations."
+        },
+        {
+          "title": "Study now",
+          "caption": "Timer with pause and session notes."
+        },
+        {
+          "title": "Error notebook",
+          "caption": "Mistakes logged with scheduled reviews."
+        },
+        {
+          "title": "Mock exams",
+          "caption": "Answer key, answer sheet and instant result."
+        }
+      ]
+    },
     "sgdoctor": {
       "name": "SGDoctor Academic",
-      "description": "Clinical platform for managing internal and external university patients, medical record signatures, appointment tracking, and medical reports."
+      "description": "UESB teaching-clinic system for scheduling, care and signed patient records.",
+      "problem": "At UESB's teaching clinic, free community care involves students, supervising professors, reception, and coordinators across scheduling, medical record validation, and supply tracking. Without a single traceable workflow, faculty review caused rework and inventory balances risked going out of sync.",
+      "solution": "Laravel and Vue with Inertia, MySQL, six access roles and two-level signatures (student and professor). Inventory uses transactions with lockForUpdate.",
+      "modules": [
+        {
+          "title": "Access",
+          "caption": "One login with six roles."
+        },
+        {
+          "title": "Schedule",
+          "caption": "Filters by specialty, professor and student."
+        },
+        {
+          "title": "Patient record",
+          "caption": "Tabbed record with controlled history."
+        },
+        {
+          "title": "Signature",
+          "caption": "The student submits, the professor approves or requests changes."
+        },
+        {
+          "title": "Inventory",
+          "caption": "Inbound and outbound movements without negative balance."
+        }
+      ]
     },
     "portdata": {
       "name": "PortData",
-      "description": "Development of crawlers and readers for automated issuance, querying, and data extraction of public certificates and invoices."
+      "description": "Development of crawlers and readers that issue and extract certificates and invoices from public agencies.",
+      "problem": "Legal Due Diligence audits require issuing, downloading, and checking certificates, court records, and debt filings across dozens of public portals, each with different layouts, CAPTCHAs, and PDF structures. Doing this manually takes hours and increases the risk of missing critical data; automation handles collection and extraction end to end.",
+      "solution": "C# orchestration with SQS queues and SQL Server, Puppeteer crawlers and TypeScript readers on AWS Lambda, with files in S3.",
+      "modules": [
+        {
+          "title": "Overview",
+          "caption": "Automated legal audit, from issuing to reading."
+        },
+        {
+          "title": "Checklists",
+          "caption": "Certificate checklist and risk list by state."
+        },
+        {
+          "title": "Creation",
+          "caption": "Pick the checklist and districts when creating the audit."
+        },
+        {
+          "title": "Results",
+          "caption": "Certificates, cases and risks in one panel, with a dossier to download."
+        }
+      ]
     },
     "microsservico": {
-      "name": "Management Microservice with ASP.NET Core",
-      "description": "Product management microservice with user registration and authentication using JWT+Bearer, based on SOLID principles for a decoupled project design."
+      "name": "Microservice with ASP.NET Core",
+      "description": "Product API with JWT sign-up and login, organized around SOLID principles.",
+      "problem": "Multi-seller catalog APIs must ensure customers can only browse products while each merchant manages strictly their own inventory, without any risk of editing or deleting another seller's items. The service enforces distinct token roles and strict ownership checks before every write.",
+      "solution": "ASP.NET Core 10, Entity Framework and MariaDB with Docker migrations, BCrypt passwords and roles in the token. Documented with Scalar.",
+      "modules": [
+        {
+          "title": "Contract",
+          "caption": "Browsable OpenAPI documentation."
+        },
+        {
+          "title": "Login",
+          "caption": "Sign-up and login that issue a JWT with the user's role."
+        },
+        {
+          "title": "Products",
+          "caption": "CRUD that returns 403 for another seller's products."
+        }
+      ]
     },
     "xpathCatcher": {
       "name": "XPath Catcher",
-      "description": "Firefox extension that generates reusable XPath selectors from selected page elements, speeding up crawler development and automated testing."
-    },
-    "openRepository": "Open {{projectName}} project repository"
+      "description": "Firefox extension that generates reusable XPaths from the clicked element.",
+      "problem": "Crawler developers and QA engineers spend time inspecting pages and hand-writing selectors that break whenever dynamic framework IDs or classes change. The extension lets you click any page element, including inside iframes, and automatically generates a unique XPath prioritizing stable attributes.",
+      "solution": "Skips framework-generated IDs and classes, prefers stable attributes and checks uniqueness with document.evaluate. Collects no data.",
+      "modules": [
+        {
+          "title": "Selection",
+          "caption": "Click an element and see it highlighted on the page."
+        },
+        {
+          "title": "Result",
+          "caption": "XPath, strategy, confidence and the element's HTML."
+        },
+        {
+          "title": "Mozilla",
+          "caption": "Published on the Firefox add-ons store."
+        }
+      ]
+    }
   },
   "contact": {
     "title": "Let's Talk?",

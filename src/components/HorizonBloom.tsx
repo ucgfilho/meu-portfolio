@@ -1362,7 +1362,7 @@ export const HorizonBloom = forwardRef<HorizonBloomRef, HorizonBloomProps>(funct
       style={{
         backgroundColor:
           normalizedBg === "transparent" || normalizedBg === "" ? undefined : backgroundColor,
-        touchAction: "pan-y",
+        touchAction: "pan-y pinch-zoom",
         ...style,
       }}
     >

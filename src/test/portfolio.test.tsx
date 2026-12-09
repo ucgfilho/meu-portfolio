@@ -84,14 +84,23 @@ describe("Portfolio Redesign — Content, Structure & Accessibility Verification
         expect(screen.getByText(ptBR.skills.testManagement)).toBeInTheDocument();
         expect(screen.getByText(ptBR.skills.allTechnologies)).toBeInTheDocument();
 
-        // Projects
-        expect(screen.getByText(ptBR.projects.portdata.name)).toBeInTheDocument();
+        // Projects (all 6 case studies + SigDelas BTX 2026 & Estudaê)
+        expect(screen.getByRole("heading", {level: 3, name: ptBR.projects.sigdelas.name})).toBeInTheDocument();
+        expect(screen.getByText(ptBR.projects.sigdelas.badge)).toBeInTheDocument();
+        expect(screen.getByText(ptBR.projects.sigdelas.description)).toBeInTheDocument();
+        expect(screen.getByAltText(ptBR.projects.sigdelas.hackathonPhotoAlt)).toHaveAttribute(
+            "src",
+            "/images/projects/sigdelas/hackathon-btx-2026.webp",
+        );
+        expect(screen.getByRole("heading", {level: 3, name: ptBR.projects.estudae.name})).toBeInTheDocument();
+        expect(screen.getByText(ptBR.projects.estudae.description)).toBeInTheDocument();
+        expect(screen.getByRole("heading", {level: 3, name: ptBR.projects.portdata.name})).toBeInTheDocument();
         expect(screen.getByText(ptBR.projects.portdata.description)).toBeInTheDocument();
-        expect(screen.getByText(ptBR.projects.sgdoctor.name)).toBeInTheDocument();
+        expect(screen.getByRole("heading", {level: 3, name: ptBR.projects.sgdoctor.name})).toBeInTheDocument();
         expect(screen.getByText(ptBR.projects.sgdoctor.description)).toBeInTheDocument();
-        expect(screen.getByText(ptBR.projects.microsservico.name)).toBeInTheDocument();
+        expect(screen.getByRole("heading", {level: 3, name: ptBR.projects.microsservico.name})).toBeInTheDocument();
         expect(screen.getByText(ptBR.projects.microsservico.description)).toBeInTheDocument();
-        expect(screen.getByText(ptBR.projects.xpathCatcher.name)).toBeInTheDocument();
+        expect(screen.getByRole("heading", {level: 3, name: ptBR.projects.xpathCatcher.name})).toBeInTheDocument();
         expect(screen.getByText(ptBR.projects.xpathCatcher.description)).toBeInTheDocument();
         expect(screen.getByText(ptBR.projects.viewMoreGithub)).toBeInTheDocument();
         expect(screen.getByText(ptBR.projects.viewGithubButton)).toBeInTheDocument();
@@ -133,6 +142,10 @@ describe("Portfolio Redesign — Content, Structure & Accessibility Verification
         expect(hrefs).toContain("#projects");
         expect(hrefs).toContain("#contact");
         expect(hrefs).toContain("https://drive.google.com/file/d/1xCiolo4vc35d92N6LmUeDl9VOH6U4TWS/view?usp=sharing");
+        expect(hrefs).toContain("https://sigdelas.cpds.tech/");
+        expect(hrefs).toContain("https://github.com/Jpoao/sigDelas");
+        expect(hrefs).toContain("https://estudaeconcursos.vercel.app/");
+        expect(hrefs).toContain("https://github.com/ucgfilho/estudae");
         expect(hrefs).toContain("https://www.portdata.tech/");
         expect(hrefs).toContain("https://sgdoctor.cpds.tech/");
         expect(hrefs).toContain("https://github.com/ucgfilho/microservice-cs");
@@ -186,14 +199,27 @@ describe("Portfolio Redesign — Content, Structure & Accessibility Verification
             expect(svg.getAttribute("aria-label")).toBeTruthy();
         }
 
-        // Verify project and contact cards do not override visible text with mismatched aria-label
-        const projectLinks = Array.from(
-            container.querySelectorAll("#projects a.arch-panel-interactive"),
+        // Verify project external links do not override visible text with mismatched aria-label
+        const projectArticles = Array.from(container.querySelectorAll("#projects article"));
+        expect(projectArticles).toHaveLength(6);
+        const projectExternalLinks = Array.from(
+            container.querySelectorAll('#projects article a[target="_blank"]'),
         );
-        expect(projectLinks).toHaveLength(4);
-        for (const link of projectLinks) {
+        expect(projectExternalLinks.length).toBeGreaterThanOrEqual(8);
+        for (const link of projectExternalLinks) {
             expect(link.hasAttribute("aria-label")).toBe(false);
         }
+
+        // Verify interactive module switching in project carousels
+        const rotasButton = screen.getByRole("button", {
+            name: ptBR.projects.sigdelas.modules[1].title,
+        });
+        expect(rotasButton).toHaveAttribute("aria-pressed", "false");
+        fireEvent.click(rotasButton);
+        expect(rotasButton).toHaveAttribute("aria-pressed", "true");
+        expect(
+            screen.getByText(ptBR.projects.sigdelas.modules[1].caption),
+        ).toBeInTheDocument();
 
         // Verify responsive WebP source in AboutSection
         const pictureSource = container.querySelector('#about picture source[type="image/webp"]');

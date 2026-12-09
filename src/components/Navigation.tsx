@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Download, Menu, X } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import { LanguageSwitcher } from "./LanguageSwitcher";
@@ -15,6 +15,7 @@ export const Navigation = () => {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [activeSection, setActiveSection] = useState<string>("");
+  const menuButtonRef = useRef<HTMLButtonElement>(null);
 
   const navItems = [
     { label: t("nav.about"), href: "#about" },
@@ -75,9 +76,12 @@ export const Navigation = () => {
   }, []);
 
   useEffect(() => {
+    if (!isMobileMenuOpen) return;
+
     const handleKeyDown = (e: KeyboardEvent) => {
-      if (e.key === "Escape" && isMobileMenuOpen) {
+      if (e.key === "Escape" && !e.defaultPrevented) {
         setIsMobileMenuOpen(false);
+        menuButtonRef.current?.focus();
       }
     };
     window.addEventListener("keydown", handleKeyDown);
@@ -88,15 +92,15 @@ export const Navigation = () => {
     <header className="fixed top-0 left-0 right-0 z-40">
       <nav
         aria-label={t("nav.title")}
-        className={`transition-colors duration-200 ${
+        className={`pt-[env(safe-area-inset-top)] transition-colors duration-200 ${
           isScrolled || isMobileMenuOpen
-            ? "bg-background"
-            : "bg-transparent"
+            ? "bg-background border-b border-border"
+            : "bg-transparent border-b border-transparent"
         }`}
       >
-        <div className="container mx-auto flex items-center justify-between gap-3 h-16 md:h-[72px]">
+        <div className="container mx-auto flex items-center justify-between gap-3 h-[var(--site-header-height)]">
           {/* Desktop Navigation */}
-          <div className="hidden lg:flex items-center gap-1">
+          <div className="hidden lg:flex items-center gap-1.5">
             {navItems.map((item) => {
               const isActive = activeSection === item.href;
               return (
@@ -104,10 +108,10 @@ export const Navigation = () => {
                   key={item.href}
                   href={item.href}
                   aria-current={isActive ? "location" : undefined}
-                  className={`relative px-3.5 py-2 text-sm font-medium transition-colors duration-200 rounded-lg ${
+                  className={`relative inline-flex items-center min-h-[40px] px-3.5 py-2 text-sm font-medium transition-colors duration-200 rounded-lg ${
                     isActive
-                      ? "text-foreground bg-surface-elevated"
-                      : "text-muted-foreground hover:text-foreground hover:bg-surface-container"
+                      ? "text-foreground bg-surface-elevated border border-border-strong/60"
+                      : "text-muted-foreground border border-transparent hover:text-foreground hover:bg-surface-container"
                   }`}
                 >
                   {item.label}
@@ -124,15 +128,13 @@ export const Navigation = () => {
 
           {/* Right: Language Switcher, Download CV & Mobile Menu Toggle */}
           <div className="flex items-center gap-2 sm:gap-2.5 ml-auto">
-            <div className="hidden sm:block">
-              <LanguageSwitcher />
-            </div>
+            <LanguageSwitcher />
 
             <a
               href="https://drive.google.com/file/d/1xCiolo4vc35d92N6LmUeDl9VOH6U4TWS/view?usp=sharing"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2 min-h-[40px] sm:min-h-[42px] px-3 sm:px-4 py-2 rounded-lg bg-foreground text-background text-xs sm:text-sm font-medium hover:bg-foreground/90 transition-colors duration-200 cursor-pointer whitespace-nowrap"
+              className="inline-flex items-center justify-center gap-2 min-h-[44px] px-3 sm:px-4 py-2 rounded-lg bg-foreground text-background text-xs sm:text-sm font-medium hover:bg-foreground/90 transition-colors duration-200 cursor-pointer"
             >
               <Download className="w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0" aria-hidden="true" />
               <span>{t("nav.downloadCv")}</span>
@@ -140,6 +142,7 @@ export const Navigation = () => {
 
             {/* Mobile Menu Button */}
             <button
+              ref={menuButtonRef}
               type="button"
               className="lg:hidden min-w-[44px] min-h-[44px] inline-flex items-center justify-center rounded-lg border border-border bg-surface-container text-foreground hover:bg-surface-elevated transition-colors duration-200 cursor-pointer"
               onClick={() => setIsMobileMenuOpen((prev) => !prev)}
@@ -155,24 +158,24 @@ export const Navigation = () => {
             </button>
           </div>
         </div>
-      </nav>
-
-      {/* Mobile & Tablet Drawer */}
-      {isMobileMenuOpen && (
         <div
           id="mobile-navigation-menu"
-          className="lg:hidden fixed inset-x-0 top-16 md:top-[72px] bottom-0 z-30 flex flex-col"
+          hidden={!isMobileMenuOpen}
+          className="lg:hidden absolute inset-x-0 top-full h-[calc(100dvh-var(--site-header-height)-env(safe-area-inset-top))]"
         >
           {/* Backdrop */}
           <div
             className="absolute inset-0 bg-background/90 backdrop-blur-md"
-            onClick={() => setIsMobileMenuOpen(false)}
+            onClick={() => {
+              setIsMobileMenuOpen(false);
+              menuButtonRef.current?.focus();
+            }}
             aria-hidden="true"
           />
 
           {/* Menu Panel */}
-          <div className="relative z-10 bg-surface border-b border-border px-5 py-6 shadow-elevated max-h-[calc(100dvh-4rem)] overflow-y-auto">
-            <div className="container mx-auto flex flex-col gap-1">
+          <div className="relative bg-surface border-b border-border py-3 sm:py-6 shadow-elevated max-h-full overflow-y-auto overscroll-contain">
+            <div className="container mx-auto grid grid-cols-1 min-[480px]:grid-cols-2 gap-1">
               {navItems.map((item) => {
                 const isActive = activeSection === item.href;
                 return (
@@ -180,9 +183,9 @@ export const Navigation = () => {
                     key={item.href}
                     href={item.href}
                     aria-current={isActive ? "location" : undefined}
-                    className={`flex items-center justify-between px-4 py-3.5 min-h-[48px] text-base font-medium rounded-lg border-b border-border/60 last:border-b-0 transition-colors duration-200 ${
+                    className={`flex items-center px-4 py-2 min-h-[48px] text-base font-medium rounded-lg border border-transparent transition-colors duration-200 ${
                       isActive
-                        ? "text-foreground bg-surface-elevated"
+                        ? "text-foreground bg-surface-elevated border-border"
                         : "text-muted-foreground hover:text-foreground hover:bg-surface-container"
                     }`}
                     onClick={() => setIsMobileMenuOpen(false)}
@@ -191,27 +194,10 @@ export const Navigation = () => {
                   </a>
                 );
               })}
-
-              <div className="pt-4 mt-2 border-t border-border flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3">
-                <a
-                  href="https://drive.google.com/file/d/1xCiolo4vc35d92N6LmUeDl9VOH6U4TWS/view?usp=sharing"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center gap-2 min-h-[44px] px-4 py-2.5 rounded-lg bg-foreground text-background text-sm font-medium hover:bg-foreground/90 transition-colors duration-200"
-                  onClick={() => setIsMobileMenuOpen(false)}
-                >
-                  <Download className="w-4 h-4" aria-hidden="true" />
-                  <span>{t("nav.downloadCv")}</span>
-                </a>
-
-                <div className="flex justify-start sm:justify-end">
-                  <LanguageSwitcher />
-                </div>
-              </div>
             </div>
           </div>
         </div>
-      )}
+      </nav>
     </header>
   );
 };

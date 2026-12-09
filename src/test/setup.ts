@@ -18,3 +18,34 @@ Object.defineProperty(window, "matchMedia", {
         },
     }),
 });
+
+class MockIntersectionObserver {
+    observe() {}
+    unobserve() {}
+    disconnect() {}
+    takeRecords() {
+        return [];
+    }
+}
+
+class MockResizeObserver {
+    observe() {}
+    unobserve() {}
+    disconnect() {}
+}
+
+if (typeof window.IntersectionObserver === "undefined") {
+    Object.defineProperty(window, "IntersectionObserver", {
+        writable: true,
+        configurable: true,
+        value: MockIntersectionObserver,
+    });
+}
+
+if (typeof window.ResizeObserver === "undefined") {
+    Object.defineProperty(window, "ResizeObserver", {
+        writable: true,
+        configurable: true,
+        value: MockResizeObserver,
+    });
+}

@@ -69,23 +69,172 @@
     "title": "Projetos",
     "viewMoreGithub": "Veja mais projetos no meu GitHub",
     "viewGithubButton": "Ver GitHub",
+    "actions": {
+      "livePlatform": "Abrir site",
+      "sourceCode": "Ver repositório",
+      "firefoxAddon": "Ver na Mozilla",
+      "expandPreview": "Ampliar captura: {{moduleName}}",
+      "closePreview": "Fechar captura",
+      "prevSlide": "Captura anterior de {{projectName}}",
+      "nextSlide": "Próxima captura de {{projectName}}"
+    },
+    "labels": {
+      "problem": "Problema",
+      "solution": "Como foi feito",
+      "stack": "Stack",
+      "modules": "Módulos"
+    },
+    "sigdelas": {
+      "name": "SigDelas",
+      "badge": "Entre as melhores colocações do Hackathon BTX 2026",
+      "description": "PWA que conecta empreendedoras de Salvador a turistas e empresas durante a Copa Feminina de 2027.",
+      "problem": "Com a Copa Feminina de 2027 na Arena Fonte Nova, turistas e empresas têm dificuldade para encontrar negócios locais liderados por mulheres, sobretudo empreendedoras informais sem CNPJ, que ficam fora dos mapas tradicionais. O SigDelas reúne essas iniciativas em uma vitrine acessível, oferece rotas a pé validadas pela comunidade e facilita a contratação direta por empresas.",
+      "solution": "Next.js 16 com Server Components, SQLite isolado por sessão de demonstração, validação com Zod e painel ESG com exportação CSV.",
+      "hackathonCaption": "A equipe durante a maratona da BTX 2026.",
+      "hackathonPhotoAlt": "Equipe do SigDelas reunida durante o Hackathon Elas em Campo, na BTX 2026",
+      "modules": [
+        {
+          "title": "Vitrine",
+          "caption": "Negócios filtrados por bairro, categoria e selos."
+        },
+        {
+          "title": "Rotas",
+          "caption": "Roteiros a pé validados por três empreendedoras do bairro."
+        },
+        {
+          "title": "Gestão",
+          "caption": "Vendas, estoque e caixa do negócio separados das finanças pessoais."
+        },
+        {
+          "title": "Capacitação",
+          "caption": "Trilhas gratuitas e envio de certificados."
+        },
+        {
+          "title": "Painel ESG",
+          "caption": "Compras das empresas em negócios de mulheres, com meta e exportação CSV."
+        }
+      ]
+    },
+    "estudae": {
+      "name": "Estudaê",
+      "description": "Plataforma para organizar os estudos de concursos a partir do edital.",
+      "problem": "Candidatos a concursos públicos lidam com editais extensos e acabam dependendo de planilhas ou cronogramas fixos que desorganizam quando algum dia falha, sem cruzar horas estudadas, questões e revisões. O Estudaê transforma o edital verticalizado em um ciclo contínuo de estudos, integrando cronômetro, caderno de erros, revisões espaçadas e simulados em um único painel.",
+      "solution": "React e Node.js em TypeScript, SQLite ou MongoDB, login com JWT e dados sensíveis cifrados com AES-256-GCM.",
+      "modules": [
+        {
+          "title": "Visão geral",
+          "caption": "Meta do dia, sequência de estudo e próximas sessões."
+        },
+        {
+          "title": "Ciclo",
+          "caption": "80% de conteúdo específico e 20% de básico."
+        },
+        {
+          "title": "Estudar agora",
+          "caption": "Cronômetro com pausa e anotações da sessão."
+        },
+        {
+          "title": "Caderno de erros",
+          "caption": "Registro dos erros com revisões agendadas."
+        },
+        {
+          "title": "Simulados",
+          "caption": "Gabarito, folha de respostas e resultado na hora."
+        }
+      ]
+    },
     "sgdoctor": {
       "name": "SGDoctor Acadêmico",
-      "description": "Plataforma para gestão de pacientes internos e externos da faculdade, assinatura de prontuários, controle de atendimentos e relatórios médicos."
+      "description": "Sistema da clínica-escola da UESB para agenda, atendimento e prontuário com assinatura.",
+      "problem": "Na clínica-escola da UESB, o atendimento gratuito à comunidade envolve alunos, professores supervisores, recepção e coordenação em etapas que vão da agenda à validação de prontuários e ao controle de materiais. Sem um fluxo único e rastreável, a conferência docente gerava retrabalho e o estoque ficava sujeito a lançamentos inconsistentes.",
+      "solution": "Laravel e Vue com Inertia, MySQL, seis perfis de acesso e assinatura em dois níveis (aluno e professor). O estoque usa transações com lockForUpdate.",
+      "modules": [
+        {
+          "title": "Acesso",
+          "caption": "Login único com seis perfis."
+        },
+        {
+          "title": "Agenda",
+          "caption": "Filtros por especialidade, professor e aluno."
+        },
+        {
+          "title": "Prontuário",
+          "caption": "Ficha em abas, com histórico controlado."
+        },
+        {
+          "title": "Assinatura",
+          "caption": "O aluno envia, o professor aprova ou pede ajuste."
+        },
+        {
+          "title": "Estoque",
+          "caption": "Entradas e saídas sem saldo negativo."
+        }
+      ]
     },
     "portdata": {
       "name": "PortData",
-      "description": "Desenvolvimento de crawlers e leitores para emissão, consulta e extração automatizada de certidões e notas fiscais em órgãos públicos."
+      "description": "Desenvolvimento de crawlers e leitores para emitir e extrair certidões e notas fiscais de órgãos públicos.",
+      "problem": "Auditorias jurídicas (Due Diligence) exigem emitir, baixar e conferir certidões, processos e débitos em dezenas de tribunais e órgãos públicos, cada um com regras, CAPTCHAs e formatos de PDF diferentes. Fazer isso manualmente consome horas da equipe e aumenta o risco de perder informações críticas; a automação assume toda a coleta e leitura.",
+      "solution": "Orquestração em C# com filas SQS e SQL Server, crawlers em Puppeteer e leitores em TypeScript no AWS Lambda, com arquivos no S3.",
+      "modules": [
+        {
+          "title": "Visão geral",
+          "caption": "Auditoria jurídica automatizada, da emissão à leitura."
+        },
+        {
+          "title": "Checklists",
+          "caption": "Checklist de certidões e lista de riscos por UF."
+        },
+        {
+          "title": "Criação",
+          "caption": "Escolha do checklist e das comarcas ao criar a auditoria."
+        },
+        {
+          "title": "Resultados",
+          "caption": "Certidões, processos e riscos em um painel, com dossiê para baixar."
+        }
+      ]
     },
     "microsservico": {
-      "name": "Microsserviço de Gestão com ASP.NET Core",
-      "description": "Microsserviço de gestão de produtos com registro e autenticação de usuários utilizando JWT+Bearer, se baseando nos princípios SOLID para um design de projeto desacoplado."
+      "name": "Microsserviço com ASP.NET Core",
+      "description": "API de produtos com cadastro e login por JWT, organizada pelos princípios SOLID.",
+      "problem": "APIs de catálogo com múltiplos vendedores precisam garantir que clientes apenas consultem produtos enquanto cada lojista gerencia somente o próprio estoque, sem risco de alterar ou excluir itens de terceiros. O serviço resolve isso com papéis distintos no token e validação estrita de autoria antes de cada gravação.",
+      "solution": "ASP.NET Core 10, Entity Framework e MariaDB com migrações em Docker, senhas com BCrypt e papéis no token. Documentada com Scalar.",
+      "modules": [
+        {
+          "title": "Contrato",
+          "caption": "Documentação OpenAPI navegável."
+        },
+        {
+          "title": "Login",
+          "caption": "Cadastro e login que emitem JWT com o papel do usuário."
+        },
+        {
+          "title": "Produtos",
+          "caption": "CRUD que responde 403 para produtos de outro vendedor."
+        }
+      ]
     },
     "xpathCatcher": {
       "name": "XPath Catcher",
-      "description": "Extensão para Firefox que gera seletores XPath reutilizáveis a partir de elementos selecionados, agilizando crawlers e testes automatizados."
-    },
-    "openRepository": "Abrir repositório do projeto {{projectName}}"
+      "description": "Extensão do Firefox que gera XPaths reutilizáveis a partir do elemento clicado.",
+      "problem": "Desenvolvedores de crawlers e testes automatizados perdem tempo inspecionando páginas e escrevendo seletores à mão que quebram quando IDs ou classes dinâmicas mudam. A extensão permite clicar em qualquer elemento da página, inclusive dentro de iframes, e gera automaticamente um XPath único, priorizando atributos estáveis.",
+      "solution": "Ignora IDs e classes gerados por frameworks, prefere atributos estáveis e confere a unicidade com document.evaluate. Não coleta dados.",
+      "modules": [
+        {
+          "title": "Seleção",
+          "caption": "Clique no elemento e veja o destaque na página."
+        },
+        {
+          "title": "Resultado",
+          "caption": "XPath, estratégia, confiança e HTML do elemento."
+        },
+        {
+          "title": "Mozilla",
+          "caption": "Publicada na loja de extensões do Firefox."
+        }
+      ]
+    }
   },
   "contact": {
     "title": "Vamos Conversar?",
@@ -130,7 +279,7 @@
         "responsibilities": [
           "Reduzi entre 70% e 90% o tempo de provisionamento de usuários e entre 30% e 50% o retrabalho na validação de prontuários, desenvolvendo o back-end de uma plataforma clínica e acadêmica com o fluxo completo de atendimento: agenda, ficha do paciente, evolução clínica, procedimentos, documentos, validação e assinatura digital com histórico e rastreabilidade.",
           "Bloqueei 100% das movimentações de estoque acima do saldo disponível e garanti rastreabilidade integral de assinaturas e alterações clínicas, implementando os fluxos em Laravel, PHP, Eloquent e PostgreSQL sob arquitetura Controller–Service–Repository, com migrations, relacionamentos entre entidades clínicas, middleware de permissões por perfil, transações com lockForUpdate e tratamento de concorrência.",
-          "Integrei os módulos de atendimento, usuários e estoque, implementando notificações e regras de negócio entre eles para sustentar o controle de estoque e a validação de prontuários descritos acima."
+          "Integrei os módulos de atendimento, usuários e estoque, implementando notificações e regras de negócio para sustentar o controle de estoque e a validação de prontuários descritos acima."
         ]
       }
     ]

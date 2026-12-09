@@ -38,29 +38,28 @@ export const LanguagesSection = () => {
     ];
 
     return (
-        <section id="languages" className="py-20 md:py-28 relative">
+        <section id="languages" className="py-12 sm:py-20 md:py-28 relative">
             <div className="container mx-auto">
                 <div className="max-w-6xl mx-auto">
                     {/* Editorial Section Header */}
                     <div className="section-header-editorial">
-                        <span className="section-index" aria-hidden="true">06 // LANGUAGES</span>
                         <h2 className="section-title">
                             {t("languagesSection.title")}
                         </h2>
                     </div>
 
                     {/* 3-Column Specification Strip */}
-                    <div className="grid grid-cols-1 sm:grid-cols-3 border-t border-l border-border rounded-lg overflow-hidden">
+                    <div className="grid grid-cols-1 sm:grid-cols-3 border-t border-l border-border-strong/70 rounded-lg overflow-hidden">
                         {languages.map((lang) => (
                             <div
                                 key={lang.code}
-                                className="border-r border-b border-border p-6 sm:p-8 bg-surface/50 hover:bg-surface-container transition-colors duration-200 flex flex-col justify-between gap-6"
+                                className="border-r border-b border-border-strong/70 p-4 sm:p-8 bg-surface-container hover:bg-surface-elevated transition-colors duration-200 flex flex-col justify-between gap-6"
                             >
                                 {/* Top bar: SVG Flag & ISO code */}
                                 <div className="flex items-center justify-between gap-3">
                                     <span
                                         aria-hidden="true"
-                                        className="w-7 h-5 overflow-hidden flex items-center justify-center border border-border rounded-sm shrink-0"
+                                        className="w-7 h-5 overflow-hidden flex items-center justify-center border border-border-strong rounded-sm shrink-0"
                                     >
                                         <lang.FlagIcon
                                             style={{width: "100%", height: "100%", display: "block"}}
@@ -68,14 +67,14 @@ export const LanguagesSection = () => {
                                     </span>
                                     <span
                                         aria-hidden="true"
-                                        className="font-mono text-xs text-muted-foreground tracking-wider"
+                                        className="font-mono text-xs font-medium text-muted-foreground tracking-wider"
                                     >
                                         {lang.code}
                                     </span>
                                 </div>
 
                                 {/* Name & Level */}
-                                <div className="pt-2 border-t border-border/60 flex items-baseline justify-between gap-4">
+                                <div className="pt-3 border-t border-border flex items-baseline justify-between gap-4">
                                     <div>
                                         <h3 className="text-lg sm:text-xl font-display font-semibold text-foreground mb-1">
                                             {lang.name}
@@ -84,7 +83,7 @@ export const LanguagesSection = () => {
                                             {lang.level}
                                         </p>
                                     </div>
-                                    <span className="font-mono text-xs text-muted-foreground">
+                                    <span className="font-mono text-sm font-semibold text-foreground tabular-nums">
                                         {lang.proficiency}%
                                     </span>
                                 </div>

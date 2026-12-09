@@ -16,6 +16,7 @@ export const LanguageSwitcher = () => {
     const {t, i18n} = useTranslation();
     const [isOpen, setIsOpen] = useState(false);
     const containerRef = useRef<HTMLDivElement>(null);
+    const triggerRef = useRef<HTMLButtonElement>(null);
 
     const currentLanguage =
         languages.find((lang) => lang.code === i18n.language) || languages[0];
@@ -29,7 +30,7 @@ export const LanguageSwitcher = () => {
     useEffect(() => {
         if (!isOpen) return;
 
-        const handlePointerDown = (e: MouseEvent) => {
+        const handlePointerDown = (e: PointerEvent) => {
             if (containerRef.current && !containerRef.current.contains(e.target as Node)) {
                 setIsOpen(false);
             }
@@ -37,14 +38,16 @@ export const LanguageSwitcher = () => {
 
         const handleKeyDown = (e: KeyboardEvent) => {
             if (e.key === "Escape") {
+                e.preventDefault();
                 setIsOpen(false);
+                triggerRef.current?.focus();
             }
         };
 
-        document.addEventListener("mousedown", handlePointerDown);
+        document.addEventListener("pointerdown", handlePointerDown);
         document.addEventListener("keydown", handleKeyDown);
         return () => {
-            document.removeEventListener("mousedown", handlePointerDown);
+            document.removeEventListener("pointerdown", handlePointerDown);
             document.removeEventListener("keydown", handleKeyDown);
         };
     }, [isOpen]);
@@ -62,17 +65,20 @@ export const LanguageSwitcher = () => {
             document.documentElement.lang = langCode;
         }
         setIsOpen(false);
+        triggerRef.current?.focus();
     };
 
     return (
-        <div ref={containerRef} className="relative inline-block">
+        <div ref={containerRef} className="relative inline-block z-10">
             <Button
+                ref={triggerRef}
                 type="button"
                 variant="ghost"
                 aria-haspopup="menu"
                 aria-expanded={isOpen}
                 onClick={() => setIsOpen((prev) => !prev)}
-                className="min-h-[40px] sm:min-h-[42px] h-auto px-2.5 sm:px-3 py-1.5 gap-2 border border-border bg-surface-container/60 hover:bg-surface-elevated text-foreground rounded-lg cursor-pointer"
+                aria-label={`${t("languageSwitcher.label")}: ${currentLanguage.label} (${currentLanguage.shortLabel})`}
+                className="min-h-[44px] h-auto px-2 sm:px-3 py-1.5 gap-1.5 sm:gap-2 border border-border-strong/70 bg-surface-container hover:bg-surface-elevated text-foreground rounded-lg cursor-pointer"
             >
                 <span
                     aria-hidden="true"
@@ -82,18 +88,18 @@ export const LanguageSwitcher = () => {
                         style={{width: "100%", height: "100%", display: "block"}}
                     />
                 </span>
-                <span className="text-xs sm:text-sm font-medium text-foreground whitespace-nowrap">
+                <span className="text-xs sm:hidden" aria-hidden="true">{currentLanguage.shortLabel}</span>
+                <span className="hidden sm:inline text-sm font-medium text-foreground whitespace-nowrap">
                     {currentLanguage.label}
                 </span>
                 <ChevronDown className="w-3.5 h-3.5 text-muted-foreground shrink-0" aria-hidden="true"/>
-                <span className="sr-only">{t("languageSwitcher.label")}</span>
             </Button>
 
             {isOpen && (
                 <div
                     role="menu"
                     aria-label={t("languageSwitcher.label")}
-                    className="absolute right-0 mt-1.5 z-50 w-44 bg-surface-elevated border border-border-strong rounded-lg p-1 shadow-elevated"
+                    className="absolute left-0 sm:left-auto sm:right-0 mt-1.5 z-50 w-44 bg-surface-elevated border border-border-strong rounded-lg p-1 shadow-elevated"
                 >
                     {languages.map((lang) => {
                         const isSelected = i18n.language === lang.code;
@@ -104,7 +110,7 @@ export const LanguageSwitcher = () => {
                                 role="menuitemradio"
                                 aria-checked={isSelected}
                                 onClick={() => changeLanguage(lang.code)}
-                                className={`w-full cursor-pointer text-xs sm:text-sm font-medium py-2.5 px-3 rounded-sm flex items-center justify-between transition-colors ${
+                                className={`w-full min-h-[44px] cursor-pointer text-sm font-medium py-2.5 px-3 rounded-sm flex items-center justify-between transition-colors ${
                                     isSelected
                                         ? "bg-foreground text-background font-semibold"
                                         : "text-foreground hover:bg-surface-container-high"

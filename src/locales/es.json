@@ -69,23 +69,172 @@
     "title": "Proyectos",
     "viewMoreGithub": "Ve más proyectos en mi GitHub",
     "viewGithubButton": "Ver GitHub",
+    "actions": {
+      "livePlatform": "Abrir sitio",
+      "sourceCode": "Ver repositorio",
+      "firefoxAddon": "Ver en Mozilla",
+      "expandPreview": "Ampliar captura: {{moduleName}}",
+      "closePreview": "Cerrar captura",
+      "prevSlide": "Captura anterior de {{projectName}}",
+      "nextSlide": "Siguiente captura de {{projectName}}"
+    },
+    "labels": {
+      "problem": "Problema",
+      "solution": "Cómo se hizo",
+      "stack": "Stack",
+      "modules": "Módulos"
+    },
+    "sigdelas": {
+      "name": "SigDelas",
+      "badge": "Entre los mejores puestos del Hackathon BTX 2026",
+      "description": "PWA que conecta a emprendedoras de Salvador con turistas y empresas durante el Mundial Femenino de 2027.",
+      "problem": "Con el Mundial Femenino de 2027 en el Arena Fonte Nova, turistas y empresas tienen dificultades para encontrar negocios locales liderados por mujeres, sobre todo emprendedoras informales sin registro empresarial que quedan fuera de los mapas comunes. SigDelas reúne estas iniciativas en una vitrina accesible, ofrece rutas a pie validadas por la comunidad y facilita la contratación directa por empresas.",
+      "solution": "Next.js 16 con Server Components, SQLite aislado por sesión de demostración, validación con Zod y panel ESG con exportación CSV.",
+      "hackathonCaption": "El equipo durante la maratón de BTX 2026.",
+      "hackathonPhotoAlt": "Equipo de SigDelas reunido durante el Hackathon Elas em Campo en BTX 2026",
+      "modules": [
+        {
+          "title": "Vitrina",
+          "caption": "Negocios filtrados por barrio, categoría y sellos."
+        },
+        {
+          "title": "Rutas",
+          "caption": "Recorridos a pie validados por tres emprendedoras del barrio."
+        },
+        {
+          "title": "Gestión",
+          "caption": "Ventas, stock y caja del negocio separados de las finanzas personales."
+        },
+        {
+          "title": "Capacitación",
+          "caption": "Rutas formativas gratuitas y envío de certificados."
+        },
+        {
+          "title": "Panel ESG",
+          "caption": "Compras de las empresas a negocios de mujeres, con meta y exportación CSV."
+        }
+      ]
+    },
+    "estudae": {
+      "name": "Estudaê",
+      "description": "Plataforma para organizar el estudio de concursos a partir del temario.",
+      "problem": "Quienes preparan oposiciones lidian con temarios extensos y terminan usando hojas de cálculo o cronogramas rígidos que se desordenan al fallar un día, sin cruzar horas de estudio, preguntas y repasos. Estudaê convierte el temario verticalizado en un ciclo continuo que integra cronómetro, cuaderno de errores, repasos espaciados y simulacros en un solo panel.",
+      "solution": "React y Node.js en TypeScript, SQLite o MongoDB, login con JWT y datos sensibles cifrados con AES-256-GCM.",
+      "modules": [
+        {
+          "title": "Visión general",
+          "caption": "Meta del día, racha de estudio y próximas sesiones."
+        },
+        {
+          "title": "Ciclo",
+          "caption": "80% de contenido específico y 20% de básico."
+        },
+        {
+          "title": "Estudiar ahora",
+          "caption": "Cronómetro con pausa y notas de la sesión."
+        },
+        {
+          "title": "Cuaderno de errores",
+          "caption": "Registro de errores con revisiones programadas."
+        },
+        {
+          "title": "Simulacros",
+          "caption": "Plantilla, hoja de respuestas y resultado al instante."
+        }
+      ]
+    },
     "sgdoctor": {
       "name": "SGDoctor Académico",
-      "description": "Plataforma para gestión de pacientes internos y externos de la facultad, firma de historias clínicas, control de atenciones e informes médicos."
+      "description": "Sistema de la clínica-escuela de la UESB para agenda, atención e historia clínica con firma.",
+      "problem": "En la clínica-escuela de la UESB, la atención gratuita a la comunidad involucra a estudiantes, docentes supervisores, recepción y coordinación desde la agenda hasta la validación de historias clínicas y el control de insumos. Sin un flujo único y trazable, la revisión docente generaba retrabajo y el stock quedaba expuesto a registros inconsistentes.",
+      "solution": "Laravel y Vue con Inertia, MySQL, seis perfiles de acceso y firma en dos niveles (estudiante y profesor). El stock usa transacciones con lockForUpdate.",
+      "modules": [
+        {
+          "title": "Acceso",
+          "caption": "Un único login con seis perfiles."
+        },
+        {
+          "title": "Agenda",
+          "caption": "Filtros por especialidad, profesor y estudiante."
+        },
+        {
+          "title": "Historia clínica",
+          "caption": "Ficha en pestañas, con historial controlado."
+        },
+        {
+          "title": "Firma",
+          "caption": "El estudiante envía, el profesor aprueba o pide ajustes."
+        },
+        {
+          "title": "Stock",
+          "caption": "Entradas y salidas sin saldo negativo."
+        }
+      ]
     },
     "portdata": {
       "name": "PortData",
-      "description": "Desarrollo de crawlers y lectores para emisión, consulta y extracción automatizada de certificados públicos y facturas electrónicas."
+      "description": "Desarrollo de crawlers y lectores para emitir y extraer certificados y facturas de organismos públicos.",
+      "problem": "Las auditorías legales (Due Diligence) exigen emitir, descargar y revisar certificados, procesos y deudas en decenas de tribunales y organismos públicos, cada uno con reglas, CAPTCHAs y formatos de PDF distintos. Hacerlo manualmente consume horas del equipo y eleva el riesgo de omitir datos críticos; la automatización asume toda la captura y lectura.",
+      "solution": "Orquestación en C# con colas SQS y SQL Server, crawlers en Puppeteer y lectores en TypeScript en AWS Lambda, con archivos en S3.",
+      "modules": [
+        {
+          "title": "Visión general",
+          "caption": "Auditoría legal automatizada, de la emisión a la lectura."
+        },
+        {
+          "title": "Checklists",
+          "caption": "Checklist de certificados y lista de riesgos por estado."
+        },
+        {
+          "title": "Creación",
+          "caption": "Elección del checklist y de las comarcas al crear la auditoría."
+        },
+        {
+          "title": "Resultados",
+          "caption": "Certificados, procesos y riesgos en un panel, con dosier para descargar."
+        }
+      ]
     },
     "microsservico": {
-      "name": "Microservicio de Gestión con ASP.NET Core",
-      "description": "Microservicio de gestión de productos con registro y autenticación de usuarios utilizando JWT+Bearer, basado en los principios SOLID para un diseño desacoplado."
+      "name": "Microservicio con ASP.NET Core",
+      "description": "API de productos con registro y login por JWT, organizada con los principios SOLID.",
+      "problem": "Las APIs de catálogo multivendedor deben asegurar que los clientes solo consulten productos mientras cada comercio gestiona únicamente su propio inventario, sin riesgo de editar o borrar artículos de terceros. El servicio lo resuelve con roles diferenciados en el token y validación estricta de autoría antes de cada escritura.",
+      "solution": "ASP.NET Core 10, Entity Framework y MariaDB con migraciones en Docker, contraseñas con BCrypt y roles en el token. Documentada con Scalar.",
+      "modules": [
+        {
+          "title": "Contrato",
+          "caption": "Documentación OpenAPI navegable."
+        },
+        {
+          "title": "Login",
+          "caption": "Registro y login que emiten un JWT con el rol del usuario."
+        },
+        {
+          "title": "Productos",
+          "caption": "CRUD que responde 403 ante productos de otro vendedor."
+        }
+      ]
     },
     "xpathCatcher": {
       "name": "XPath Catcher",
-      "description": "Extensión para Firefox que genera selectores XPath reutilizables desde elementos seleccionados, agilizando el desarrollo de crawlers y pruebas automatizadas."
-    },
-    "openRepository": "Abrir repositorio del proyecto {{projectName}}"
+      "description": "Extensión de Firefox que genera XPaths reutilizables a partir del elemento seleccionado.",
+      "problem": "Quienes desarrollan crawlers y pruebas automatizadas pierden tiempo inspeccionando páginas y escribiendo selectores a mano que fallan cuando cambian los IDs o clases dinámicas. La extensión permite hacer clic en cualquier elemento, incluso dentro de iframes, y genera automáticamente un XPath único priorizando atributos estables.",
+      "solution": "Ignora IDs y clases generados por frameworks, prefiere atributos estables y comprueba la unicidad con document.evaluate. No recolecta datos.",
+      "modules": [
+        {
+          "title": "Selección",
+          "caption": "Haz clic en el elemento y míralo resaltado en la página."
+        },
+        {
+          "title": "Resultado",
+          "caption": "XPath, estrategia, confianza y HTML del elemento."
+        },
+        {
+          "title": "Mozilla",
+          "caption": "Publicada en la tienda de extensiones de Firefox."
+        }
+      ]
+    }
   },
   "contact": {
     "title": "¿Hablamos?",

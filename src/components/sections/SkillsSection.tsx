@@ -87,38 +87,29 @@ export const SkillsSection = () => {
   ];
 
   return (
-    <section id="skills" className="py-20 md:py-28 relative">
+    <section id="skills" className="py-12 sm:py-20 md:py-28 relative">
       <div className="container mx-auto">
         <div className="max-w-6xl mx-auto">
           {/* Editorial Section Header */}
           <div className="section-header-editorial">
-            <span className="section-index" aria-hidden="true">03 // CAPABILITIES</span>
             <h2 className="section-title">{t("skills.title")}</h2>
           </div>
 
           {/* Unified Architectural Matrix */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 border-t border-l border-border rounded-lg overflow-hidden">
-            {skillCategories.map((category, idx) => (
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 border-t border-l border-border-strong/70 rounded-lg overflow-hidden">
+            {skillCategories.map((category) => (
               <div
                 key={category.title}
-                className="border-r border-b border-border p-6 lg:p-7 bg-surface/50 hover:bg-surface-container transition-colors duration-200 flex flex-col justify-between gap-6"
+                className="border-r border-b border-border-strong/70 p-4 sm:p-6 lg:p-7 bg-surface-container hover:bg-surface-elevated transition-colors duration-200 flex flex-col justify-between gap-6"
               >
                 {/* Category header */}
-                <div className="flex items-start justify-between gap-3">
-                  <div className="flex items-center gap-3">
-                    <div className="icon-container-sm shrink-0">
-                      <category.icon className="w-4 h-4 text-foreground" aria-hidden="true" />
-                    </div>
-                    <h3 className="text-base sm:text-lg font-display font-medium text-foreground leading-snug">
-                      {category.title}
-                    </h3>
+                <div className="flex items-center gap-3">
+                  <div className="icon-container-sm shrink-0">
+                    <category.icon className="w-4 h-4 text-foreground" aria-hidden="true" />
                   </div>
-                  <span
-                    aria-hidden="true"
-                    className="font-mono text-[11px] text-muted-foreground select-none"
-                  >
-                    {String(idx + 1).padStart(2, "0")}
-                  </span>
+                  <h3 className="text-lg sm:text-xl font-display font-semibold text-foreground leading-snug">
+                    {category.title}
+                  </h3>
                 </div>
 
                 {/* Skills list */}

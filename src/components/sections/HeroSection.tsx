@@ -57,13 +57,13 @@ export const HeroSection = () => {
                 grain={0.25}
                 interactive
                 intro
-                className="min-h-[calc(100svh-4rem)]"
+                className="min-h-0"
             >
-                <div className="min-h-[calc(100svh-4rem)] pt-28 pb-16 md:pt-36 md:pb-24 flex flex-col justify-center">
+                <div className="min-h-[100svh] sm:min-h-[calc(100svh-4rem)] pt-[calc(var(--site-header-height)+env(safe-area-inset-top)+1.5rem)] pb-10 sm:pt-28 sm:pb-16 md:pt-36 md:pb-24 flex flex-col justify-center">
                     <div className="container mx-auto">
                         <div className="flex flex-col items-center text-center max-w-3xl mx-auto">
                             {/* Greeting */}
-                            <span className="text-xs sm:text-sm font-medium uppercase tracking-[0.18em] text-muted-foreground mb-3">
+                            <span className="text-xs sm:text-sm font-medium uppercase tracking-[0.16em] text-foreground/80 mb-3">
                                 {t("hero.greeting")}
                             </span>
 
@@ -73,23 +73,23 @@ export const HeroSection = () => {
                             </h1>
 
                             {/* Role Subtitle */}
-                            <div className="flex items-center justify-center gap-3 mb-8">
-                                <span aria-hidden="true" className="w-6 h-[2px] bg-foreground shrink-0"/>
-                                <p className="font-display text-xl sm:text-2xl md:text-3xl font-medium text-foreground/90 tracking-tight">
+                            <div className="flex items-center justify-center gap-2 sm:gap-3 mb-6 sm:mb-8">
+                                <span aria-hidden="true" className="w-3 sm:w-6 h-[2px] bg-foreground shrink-0"/>
+                                <p className="font-display text-xl sm:text-2xl md:text-3xl font-medium text-foreground tracking-tight">
                                     {t("hero.title")}
                                 </p>
-                                <span aria-hidden="true" className="w-6 h-[2px] bg-foreground shrink-0"/>
+                                <span aria-hidden="true" className="w-3 sm:w-6 h-[2px] bg-foreground shrink-0"/>
                             </div>
 
                             {/* CTA Buttons */}
-                            <div className="flex flex-wrap items-center justify-center gap-3.5 mb-10 w-full sm:w-auto">
+                            <div className="flex flex-wrap items-center justify-center gap-3.5 mb-6 sm:mb-10 w-full sm:w-auto">
                                 <Button variant="default" size="lg" className="w-full sm:w-auto" asChild>
                                     <a href="#projects" className="group">
                                         <span>{t("hero.viewProjects")}</span>
                                         <ArrowRight className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-1" aria-hidden="true"/>
                                     </a>
                                 </Button>
-                                <Button variant="outline" size="lg" className="w-full sm:w-auto" asChild>
+                                <Button variant="outline" size="lg" className="w-full sm:w-auto bg-surface-container/90 border-border-strong" asChild>
                                     <a href="#contact">
                                         <span>{t("hero.contact")}</span>
                                         <Mail className="w-4 h-4" aria-hidden="true"/>
@@ -98,7 +98,7 @@ export const HeroSection = () => {
                             </div>
 
                             {/* Social Links */}
-                            <div className="flex items-center justify-center gap-2.5 w-full sm:w-auto">
+                            <div className="flex items-center justify-center gap-3 w-full sm:w-auto">
                                 {socialLinks.map((social) => (
                                     <a
                                         key={social.label}
@@ -106,7 +106,7 @@ export const HeroSection = () => {
                                         target="_blank"
                                         rel="noopener noreferrer"
                                         aria-label={t("hero.visitProfile", {platform: social.label})}
-                                        className="min-w-[44px] min-h-[44px] inline-flex items-center justify-center rounded-lg border border-border bg-surface-container/80 backdrop-blur-sm text-muted-foreground hover:text-background hover:bg-foreground hover:border-foreground transition-colors duration-200 cursor-pointer"
+                                        className="min-w-[44px] min-h-[44px] inline-flex items-center justify-center rounded-lg border border-border-strong bg-surface-container/90 backdrop-blur-sm text-foreground/90 hover:text-background hover:bg-foreground hover:border-foreground transition-colors duration-200 cursor-pointer"
                                     >
                                         <social.icon className="w-4 h-4" aria-hidden="true"/>
                                     </a>

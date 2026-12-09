@@ -1,105 +1,120 @@
 import { ArrowUpRight, Github } from "lucide-react";
 import { useTranslation } from "react-i18next";
+import { ProjectDossier, type ProjectCaseItem } from "./ProjectDossier";
 
 /* =============================================================================
-   ProjectsSection - Swiss Editorial Technical Design System
-   - Architectural case dossiers with visible external indicators (touch-friendly)
-   - Semantic h2/h3 hierarchy & design-token monospaced stack tags
+   ProjectsSection
+   - Um bloco por projeto: título, links, capturas reais por módulo,
+     problema, solução e stack.
    ============================================================================= */
+
+interface ModuleText {
+  title: string;
+  caption: string;
+}
+
+const IMG = "/images/projects";
+
+const MODULE_IMAGES = {
+  sigdelas: ["vitrine", "rotas", "gestao", "capacitacao", "esg"],
+  estudae: ["visao-geral", "ciclo", "estudar-agora", "caderno-erros", "simulados"],
+  sgdoctor: ["login", "agenda", "prontuario", "assinatura", "estoque"],
+  portdata: ["visao-geral", "configuracoes", "orquestracao", "resultados"],
+  microsservico: ["arquitetura-openapi", "autenticacao-rbac", "catalogo-produtos"],
+  xpathCatcher: ["inspecao-dom", "popup-estrategia", "firefox-addons"],
+} as const;
+
+const IMAGE_DIR = {
+  sigdelas: "sigdelas",
+  estudae: "estudae",
+  sgdoctor: "sgdoctor",
+  portdata: "portdata",
+  microsservico: "microsservico",
+  xpathCatcher: "xpath-catcher",
+} as const;
+
+type ProjectKey = keyof typeof MODULE_IMAGES;
 
 export const ProjectsSection = () => {
   const { t } = useTranslation();
 
-  const projects = [
-    {
-      name: t("projects.portdata.name"),
-      description: t("projects.portdata.description"),
-      technologies: ["C#", "TypeScript", "Puppeteer"],
-      link: "https://www.portdata.tech/",
-    },
-    {
-      name: t("projects.sgdoctor.name"),
-      description: t("projects.sgdoctor.description"),
-      technologies: ["Laravel", "Vue", "Inertia"],
-      link: "https://sgdoctor.cpds.tech/",
-    },
-    {
-      name: t("projects.microsservico.name"),
-      description: t("projects.microsservico.description"),
-      technologies: ["C#", "ASP.NET", "Entity Framework", "MariaDB", "JWT", "SOLID", "Scalar"],
-      link: "https://github.com/ucgfilho/microservice-cs",
-    },
-    {
-      name: t("projects.xpathCatcher.name"),
-      description: t("projects.xpathCatcher.description"),
-      technologies: ["JavaScript", "XPath"],
-      link: "https://addons.mozilla.org/pt-BR/firefox/addon/xpath-catcher/",
-    },
+  const build = (
+    key: ProjectKey,
+    extra: Pick<
+      ProjectCaseItem,
+      "technologies" | "liveUrl" | "liveLabelKey" | "repoUrl" | "hackathon"
+    >,
+  ): ProjectCaseItem => {
+    const texts = t(`projects.${key}.modules`, {
+      returnObjects: true,
+    }) as ModuleText[];
+    return {
+      anchorId: `project-${key}`,
+      name: t(`projects.${key}.name`),
+      description: t(`projects.${key}.description`),
+      problem: t(`projects.${key}.problem`),
+      solution: t(`projects.${key}.solution`),
+      modules: MODULE_IMAGES[key].map((file, i) => ({
+        title: texts[i].title,
+        caption: texts[i].caption,
+        image: `${IMG}/${IMAGE_DIR[key]}/${file}.webp`,
+      })),
+      ...extra,
+    };
+  };
+
+  const projects: ProjectCaseItem[] = [
+    build("sigdelas", {
+      technologies: ["Next.js 16", "TypeScript", "Tailwind CSS", "SQLite", "Zod", "next-intl", "Docker"],
+      liveUrl: "https://sigdelas.cpds.tech/",
+      repoUrl: "https://github.com/Jpoao/sigDelas",
+      hackathon: {
+        badge: t("projects.sigdelas.badge"),
+        caption: t("projects.sigdelas.hackathonCaption"),
+        photo: `${IMG}/sigdelas/hackathon-btx-2026.webp`,
+        photoAlt: t("projects.sigdelas.hackathonPhotoAlt"),
+      },
+    }),
+    build("estudae", {
+      technologies: ["React 19", "TypeScript", "Node.js", "Tailwind CSS", "SQLite", "MongoDB", "JWT", "Playwright"],
+      liveUrl: "https://estudaeconcursos.vercel.app/",
+      repoUrl: "https://github.com/ucgfilho/estudae",
+    }),
+    build("sgdoctor", {
+      technologies: ["Laravel", "PHP", "Vue 3", "Inertia", "MySQL", "PrimeVue", "Docker", "PHPUnit", "Cypress"],
+      liveUrl: "https://sgdoctor.cpds.tech/",
+    }),
+    build("portdata", {
+      technologies: ["C#", ".NET", "TypeScript", "Puppeteer", "AWS Lambda", "Amazon S3", "Amazon SQS", "SQL Server"],
+      liveUrl: "https://www.portdata.tech/",
+    }),
+    build("microsservico", {
+      technologies: ["C#", "ASP.NET Core 10", "Entity Framework Core", "MariaDB", "JWT", "BCrypt", "Docker", "Scalar"],
+      repoUrl: "https://github.com/ucgfilho/microservice-cs",
+    }),
+    build("xpathCatcher", {
+      technologies: ["JavaScript", "WebExtensions", "XPath"],
+      liveUrl: "https://addons.mozilla.org/pt-BR/firefox/addon/xpath-catcher/",
+      liveLabelKey: "firefoxAddon",
+    }),
   ];
 
   return (
-    <section id="projects" className="py-20 md:py-28 relative">
+    <section id="projects" className="py-12 sm:py-20 md:py-28 relative">
       <div className="container mx-auto">
         <div className="max-w-6xl mx-auto">
-          {/* Editorial Section Header */}
           <div className="section-header-editorial">
-            <span className="section-index" aria-hidden="true">04 // SELECTED WORK</span>
             <h2 className="section-title">{t("projects.title")}</h2>
           </div>
 
-          {/* Projects Architectural Grid */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            {projects.map((project, index) => (
-              <a
-                key={index}
-                href={project.link}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="arch-panel-interactive group p-6 sm:p-8 flex flex-col justify-between"
-              >
-                <div>
-                  {/* Top metadata bar */}
-                  <div className="flex items-center justify-between gap-4 pb-4 mb-5 border-b border-border/70">
-                    <span
-                      aria-hidden="true"
-                      className="font-mono text-xs text-muted-foreground tracking-wider"
-                    >
-                      PRJ // {String(index + 1).padStart(2, "0")}
-                    </span>
-                    <span
-                      aria-hidden="true"
-                      className="w-8 h-8 inline-flex items-center justify-center border border-border bg-surface text-muted-foreground rounded-lg group-hover:bg-foreground group-hover:text-background group-hover:border-foreground transition-colors duration-200"
-                    >
-                      <ArrowUpRight className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-                    </span>
-                  </div>
-
-                  {/* Project Title */}
-                  <h3 className="text-xl sm:text-2xl font-display font-semibold text-foreground mb-3 group-hover:text-foreground transition-colors">
-                    {project.name}
-                  </h3>
-
-                  {/* Description */}
-                  <p className="text-muted-foreground text-base leading-[1.7] mb-8">
-                    {project.description}
-                  </p>
-                </div>
-
-                {/* Technologies */}
-                <div className="flex flex-wrap gap-2 pt-4 border-t border-border/60">
-                  {project.technologies.map((tech, techIndex) => (
-                    <span key={techIndex} className="tech-tag">
-                      {tech}
-                    </span>
-                  ))}
-                </div>
-              </a>
+          <div className="space-y-6 sm:space-y-10 md:space-y-12">
+            {projects.map((project) => (
+              <ProjectDossier key={project.anchorId} project={project} />
             ))}
           </div>
 
-          {/* GitHub CTA */}
-          <div className="mt-12 p-6 sm:p-8 border border-border bg-surface-container rounded-lg flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
-            <p className="text-sm sm:text-base text-muted-foreground">
+          <div className="mt-12 arch-panel border-border-strong/70 p-4 sm:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <p className="text-base text-foreground/90">
               {t("projects.viewMoreGithub")}
             </p>
             <a
@@ -121,4 +136,3 @@ export const ProjectsSection = () => {
     </section>
   );
 };
-
