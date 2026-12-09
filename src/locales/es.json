@@ -70,9 +70,9 @@
     "viewMoreGithub": "Ve más proyectos en mi GitHub",
     "viewGithubButton": "Ver GitHub",
     "actions": {
-      "livePlatform": "Abrir sitio",
+      "livePlatform": "Abrir plataforma",
       "sourceCode": "Ver repositorio",
-      "firefoxAddon": "Ver en Mozilla",
+      "firefoxAddon": "Ver en Mozilla Add-ons",
       "expandPreview": "Ampliar captura: {{moduleName}}",
       "closePreview": "Cerrar captura",
       "prevSlide": "Captura anterior de {{projectName}}",
@@ -268,7 +268,8 @@
           "Amplié en aproximadamente un 35% la cobertura automatizada de organismos públicos al desarrollar y mejorar más de 15 flujos de automatización para la emisión, captura y lectura de certificados, comprobantes de pago, facturas y consultas en un ecosistema C#, .NET e TypeScript, integrando portales como TJRS, TRF1, TRF5, MPT, MPMT, TCU, CETESB, SEMAE y SAESA SCS.",
           "Estructuré la capa de orquestación en C# responsable de la distribución de auditorías y del ciclo de vida de las tasks, implementando control de reintentos, gestión de colas SQS y persistencia en SQL Server, con crawlers parametrizados en JSON y lectores en TypeScript (Puppeteer, APIs REST, regex, resolución de CAPTCHA, manipulación de PDFs y tratamiento de modales), validados mediante pruebas integradas en entornos locales y de homologación ejecutados a través de AWS Lambda.",
           "Reduje hasta en un 23% el tiempo de ejecución de flujos específicos y disminuí entre un 20% y un 30% las fallas e intervenciones manuales en las automatizaciones, entregando más de 40 mejoras en producción en los primeros meses de proyecto, distribuidas en más de 20 componentes (servicios C# de backend, crawlers TypeScript y lectores de notas fiscales), generando un ahorro estimado en decenas de horas mensuales de operación y retrabajo para el equipo."
-        ]
+        ],
+        "logo": "/images/companies/port-louis.png"
       },
       {
         "company": "CPDS – Centro de Pesquisa e Desenvolvimento de Software",
@@ -280,7 +281,8 @@
           "Reduje entre un 70% y un 90% el tiempo de aprovisionamiento de usuarios y entre un 30% y un 50% el retrabajo en la validación de historias clínicas, desarrollando el back-end de una plataforma clínica y académica con el flujo completo de atención: agenda, ficha del paciente, evolución clínica, procedimientos, documentos, validación y firma digital con historial y trazabilidad.",
           "Bloqueé el 100% de los movimientos de stock superiores al saldo disponible y garanticé la trazabilidad integral de firmas y modificaciones clínicas, implementando los flujos en Laravel, PHP, Eloquent y PostgreSQL bajo arquitectura Controller–Service–Repository, con migraciones, relaciones entre entidades clínicas, middleware de permisos por perfil, transacciones con lockForUpdate y tratamiento de concurrencia.",
           "Integré los módulos de atención, usuarios y stock, implementando notificaciones y reglas de negocio entre ellos para sustentar el control de stock y la validación de historias clínicas descritas anteriormente."
-        ]
+        ],
+        "logo": "/images/companies/cpds.png"
       }
     ]
   },

@@ -82,7 +82,7 @@ export const LanguageSwitcher = () => {
             >
                 <span
                     aria-hidden="true"
-                    className="flex items-center justify-center w-5 h-3.5 overflow-hidden shrink-0 border border-border/60 rounded-[2px]"
+                    className="flex items-center justify-center icon-motion-flag w-5 h-3.5 overflow-hidden shrink-0 border border-border/60 rounded-[2px]"
                 >
                     <currentLanguage.FlagIcon
                         style={{width: "100%", height: "100%", display: "block"}}
@@ -92,7 +92,7 @@ export const LanguageSwitcher = () => {
                 <span className="hidden sm:inline text-sm font-medium text-foreground whitespace-nowrap">
                     {currentLanguage.label}
                 </span>
-                <ChevronDown className="w-3.5 h-3.5 text-muted-foreground shrink-0" aria-hidden="true"/>
+                <ChevronDown className="icon-motion-dropdown w-3.5 h-3.5 text-muted-foreground shrink-0" aria-hidden="true"/>
             </Button>
 
             {isOpen && (
@@ -119,7 +119,7 @@ export const LanguageSwitcher = () => {
                                 <span className="flex items-center gap-2.5">
                                     <span
                                         aria-hidden="true"
-                                        className="w-5 h-3.5 overflow-hidden flex items-center justify-center shrink-0 border border-border/50 rounded-[2px]"
+                                        className="icon-motion-flag w-5 h-3.5 overflow-hidden flex items-center justify-center shrink-0 border border-border/50 rounded-[2px]"
                                     >
                                         <lang.FlagIcon
                                             style={{width: "100%", height: "100%", display: "block"}}

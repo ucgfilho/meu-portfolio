@@ -1,0 +1,142 @@
+.mail-open {
+  opacity: 0;
+}
+
+.icon-motion-flag {
+  position: relative;
+}
+
+.icon-motion-flag::after {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(110deg, transparent 25%, rgb(255 255 255 / 45%) 50%, transparent 75%);
+  opacity: 0;
+  content: "";
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  :root {
+    --icon-duration: 400ms;
+    --icon-duration-sequence: 500ms;
+    --icon-easing: cubic-bezier(0.2, 0, 0, 1);
+  }
+
+  .icon-motion-next { --icon-keyframes: icon-next; }
+  .icon-motion-prev { --icon-keyframes: icon-prev; }
+  .icon-motion-top { --icon-keyframes: icon-top; }
+  .icon-motion-external { --icon-keyframes: icon-external; }
+  .icon-motion-dropdown { --icon-keyframes: icon-dropdown; }
+  .icon-motion-close { --icon-keyframes: icon-close; }
+  .icon-motion-github { --icon-keyframes: icon-github; }
+  .icon-motion-gitlab { --icon-keyframes: icon-gitlab; }
+  .icon-motion-linkedin { --icon-keyframes: icon-linkedin; }
+  .download-arrow { --icon-keyframes: icon-download; }
+  .icon-motion-mail,
+  .icon-motion-download { --icon-duration: var(--icon-duration-sequence); }
+  .icon-motion-expand > :nth-child(odd) { --icon-keyframes: icon-expand-out; }
+  .icon-motion-expand > :nth-child(even) { --icon-keyframes: icon-expand-back; }
+  .icon-motion-menu > :nth-child(2) { --icon-keyframes: icon-menu-top; }
+  .icon-motion-menu > :nth-child(3) { --icon-keyframes: icon-menu-bottom; }
+  .mail-closed { --icon-keyframes: icon-mail-closed; }
+  .mail-open { --icon-keyframes: icon-mail-open; }
+  .mail-letter { --icon-keyframes: icon-mail-letter; }
+
+  [data-icon-motion-active]
+    :where([class*="icon-motion-"], .download-arrow, .icon-motion-expand > *,
+      .icon-motion-menu > *, .mail-closed, .mail-open, .mail-letter) {
+    animation: var(--icon-keyframes, none) var(--icon-duration) var(--icon-easing) both paused;
+  }
+
+  [data-icon-motion-active] .icon-motion-flag::after {
+    animation: icon-flag var(--icon-duration) linear both paused;
+  }
+}
+
+@keyframes icon-next {
+  50% { transform: translateX(3px); }
+}
+
+@keyframes icon-prev {
+  50% { transform: translateX(-3px); }
+}
+
+@keyframes icon-top {
+  50% { transform: translateY(-3px); }
+}
+
+@keyframes icon-external {
+  50% { transform: translate(2px, -2px); }
+}
+
+@keyframes icon-download {
+  0% {
+    transform: translateY(0);
+    animation-timing-function: cubic-bezier(0.3, 0, 0.8, 0.15);
+  }
+
+  46% {
+    transform: translateY(16px);
+    animation-timing-function: steps(1, end);
+  }
+
+  52% { transform: translateY(-16px); }
+  100% { transform: translateY(0); }
+}
+
+@keyframes icon-dropdown {
+  50% { transform: translateY(1px); }
+}
+
+@keyframes icon-close {
+  50% { transform: rotate(12deg); }
+}
+
+@keyframes icon-menu-top {
+  50% { transform: translateY(-1px); }
+}
+
+@keyframes icon-menu-bottom {
+  50% { transform: translateY(1px); }
+}
+
+@keyframes icon-expand-out {
+  50% { transform: translate(1px, -1px); }
+}
+
+@keyframes icon-expand-back {
+  50% { transform: translate(-1px, 1px); }
+}
+
+@keyframes icon-mail-closed {
+  0%, 100% { opacity: 1; }
+  26%, 74% { opacity: 0; }
+}
+
+@keyframes icon-mail-open {
+  0%, 100% { opacity: 0; }
+  26%, 74% { opacity: 1; }
+}
+
+@keyframes icon-mail-letter {
+  0%, 100% { transform: translateY(3px); }
+  45%, 60% { transform: translateY(0); }
+}
+
+@keyframes icon-github {
+  50% { transform: rotate(-7deg); }
+}
+
+@keyframes icon-gitlab {
+  40% { transform: translateY(-1px); }
+  70% { transform: translateY(1px); }
+}
+
+@keyframes icon-linkedin {
+  50% { transform: translateY(-2px); }
+}
+
+@keyframes icon-flag {
+  from { opacity: 0; transform: translateX(-100%); }
+  50% { opacity: 1; }
+  to { opacity: 0; transform: translateX(100%); }
+}

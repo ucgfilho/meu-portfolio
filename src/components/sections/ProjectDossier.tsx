@@ -49,10 +49,8 @@ interface Lightbox {
   caption: string;
 }
 
-const arrowClass =
-  "w-4 h-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5";
 const controlBtnClass =
-  "min-w-[44px] min-h-[44px] inline-flex items-center justify-center rounded-lg border border-border-strong bg-surface-elevated text-foreground hover:bg-foreground hover:text-background hover:border-foreground transition-colors duration-150 cursor-pointer";
+  "min-w-[44px] min-h-[44px] inline-flex items-center justify-center rounded-lg border border-border-strong bg-surface-elevated text-foreground hover:bg-foreground hover:text-background hover:border-foreground cursor-pointer";
 
 export const ProjectDossier = ({ project }: { project: ProjectCaseItem }) => {
   const { t } = useTranslation();
@@ -142,7 +140,7 @@ export const ProjectDossier = ({ project }: { project: ProjectCaseItem }) => {
                 className="group"
               >
                 <span>{t(`projects.actions.${project.liveLabelKey ?? "livePlatform"}`)}</span>
-                <ArrowUpRight className={arrowClass} aria-hidden="true" />
+                <ArrowUpRight className="w-4 h-4 icon-motion-external" aria-hidden="true" />
               </a>
             </Button>
           )}
@@ -159,9 +157,9 @@ export const ProjectDossier = ({ project }: { project: ProjectCaseItem }) => {
                 rel="noopener noreferrer"
                 className="group"
               >
-                <Github className="w-4 h-4 shrink-0" aria-hidden="true" />
+                <Github className="icon-motion-github w-4 h-4 shrink-0" aria-hidden="true" />
                 <span>{t("projects.actions.sourceCode")}</span>
-                <ArrowUpRight className={arrowClass} aria-hidden="true" />
+                <ArrowUpRight className="w-4 h-4 icon-motion-external" aria-hidden="true" />
               </a>
             </Button>
           )}
@@ -244,7 +242,7 @@ export const ProjectDossier = ({ project }: { project: ProjectCaseItem }) => {
                 })}
                 className={controlBtnClass}
               >
-                <Maximize2 className="w-4 h-4" aria-hidden="true" />
+                <Maximize2 className="icon-motion-expand w-4 h-4" aria-hidden="true" />
               </button>
               <button
                 type="button"
@@ -254,7 +252,7 @@ export const ProjectDossier = ({ project }: { project: ProjectCaseItem }) => {
                 })}
                 className={controlBtnClass}
               >
-                <ChevronLeft className="w-4 h-4" aria-hidden="true" />
+                <ChevronLeft className="icon-motion-prev w-4 h-4" aria-hidden="true" />
               </button>
               <button
                 type="button"
@@ -264,7 +262,7 @@ export const ProjectDossier = ({ project }: { project: ProjectCaseItem }) => {
                 })}
                 className={controlBtnClass}
               >
-                <ChevronRight className="w-4 h-4" aria-hidden="true" />
+                <ChevronRight className="icon-motion-next w-4 h-4" aria-hidden="true" />
               </button>
             </div>
           </div>

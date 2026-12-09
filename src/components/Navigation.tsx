@@ -1,7 +1,8 @@
 import { useEffect, useRef, useState } from "react";
-import { Download, Menu, X } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import { LanguageSwitcher } from "./LanguageSwitcher";
+import { AnimatedDownloadIcon } from "./icons/AnimatedDownloadIcon";
 
 /* =============================================================================
    Navigation - Swiss Editorial Technical Design System
@@ -155,7 +156,7 @@ export const Navigation = () => {
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center gap-2 min-h-[44px] px-3 sm:px-4 py-2 rounded-lg bg-foreground text-background text-xs sm:text-sm font-medium hover:bg-foreground/90 transition-colors duration-200 cursor-pointer"
             >
-              <Download className="w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0" aria-hidden="true" />
+              <AnimatedDownloadIcon className="w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0" />
               <span>{t("nav.downloadCv")}</span>
             </a>
 
@@ -170,9 +171,9 @@ export const Navigation = () => {
               aria-controls="mobile-navigation-menu"
             >
               {isMobileMenuOpen ? (
-                <X className="w-5 h-5" aria-hidden="true" />
+                <X className="icon-motion-close w-5 h-5" aria-hidden="true" />
               ) : (
-                <Menu className="w-5 h-5" aria-hidden="true" />
+                <Menu className="icon-motion-menu w-5 h-5" aria-hidden="true" />
               )}
             </button>
           </div>

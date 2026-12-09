@@ -1,4 +1,5 @@
-import {ArrowUpRight, Github, Linkedin, Mail, MapPin, Phone} from "lucide-react";
+import {AnimatedMailIcon} from "@/components/icons/AnimatedMailIcon";
+import {ArrowUpRight, Github, Linkedin, MapPin, Phone} from "lucide-react";
 import {GitLabIcon} from "@/components/icons/GitLabIcon";
 import {useTranslation} from "react-i18next";
 
@@ -16,24 +17,28 @@ export const ContactSection = () => {
             name: "LinkedIn",
             href: "https://www.linkedin.com/in/ucgfilho/",
             icon: Linkedin,
+            motion: "icon-motion-linkedin",
             description: t("contact.linkedinDescription"),
         },
         {
             name: "GitHub",
             href: "https://github.com/ucgfilho",
             icon: Github,
+            motion: "icon-motion-github",
             description: t("contact.githubDescription"),
         },
         {
             name: "GitLab",
             href: "https://gitlab.com/ucgfilho",
             icon: GitLabIcon,
+            motion: "icon-motion-gitlab",
             description: t("contact.gitlabDescription"),
         },
         {
             name: "Email",
             href: "mailto:ucgf.profissional@gmail.com",
-            icon: Mail,
+            icon: AnimatedMailIcon,
+            motion: "",
             description: t("contact.emailDescription"),
         },
     ];
@@ -83,10 +88,10 @@ export const ContactSection = () => {
                                     className="border-r border-b border-border-strong/70 p-6 bg-surface-container hover:bg-surface-elevated transition-colors duration-200 group flex flex-col justify-between gap-6 cursor-pointer"
                                 >
                                     <div className="flex items-center justify-between gap-4" aria-hidden="true">
-                                        <div className="icon-container border-border-strong/70 group-hover:bg-foreground group-hover:text-background group-hover:border-foreground transition-colors duration-200">
-                                            <link.icon className="w-4 h-4"/>
+                                        <div className="icon-container border-border-strong/70 group-hover:bg-foreground group-hover:text-background group-hover:border-foreground duration-200">
+                                            <link.icon className={`w-4 h-4 ${link.motion}`}/>
                                         </div>
-                                        <ArrowUpRight className="w-4 h-4 text-muted-foreground group-hover:text-foreground transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"/>
+                                        <ArrowUpRight className="w-4 h-4 text-muted-foreground group-hover:text-foreground icon-motion-external"/>
                                     </div>
 
                                     <div>

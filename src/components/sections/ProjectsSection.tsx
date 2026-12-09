@@ -67,7 +67,6 @@ export const ProjectsSection = () => {
     build("sigdelas", {
       technologies: ["Next.js 16", "TypeScript", "Tailwind CSS", "SQLite", "Zod", "next-intl", "Docker"],
       liveUrl: "https://sigdelas.cpds.tech/",
-      repoUrl: "https://github.com/Jpoao/sigDelas",
       hackathon: {
         badge: t("projects.sigdelas.badge"),
         caption: t("projects.sigdelas.hackathonCaption"),
@@ -123,10 +122,10 @@ export const ProjectsSection = () => {
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center gap-2.5 min-h-[44px] px-5 py-2.5 rounded-lg bg-foreground text-background text-sm font-medium hover:bg-foreground/90 transition-colors duration-200 group cursor-pointer shrink-0 w-full sm:w-auto"
             >
-              <Github className="w-4 h-4" aria-hidden="true" />
+              <Github className="icon-motion-github w-4 h-4" aria-hidden="true" />
               <span>{t("projects.viewGithubButton")}</span>
               <ArrowUpRight
-                className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                className="w-4 h-4 icon-motion-external"
                 aria-hidden="true"
               />
             </a>

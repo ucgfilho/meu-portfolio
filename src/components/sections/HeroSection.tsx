@@ -1,5 +1,6 @@
+import {AnimatedMailIcon} from "@/components/icons/AnimatedMailIcon";
 import {Button} from "@/components/ui/button";
-import {ArrowRight, Github, Linkedin, Mail} from "lucide-react";
+import {ArrowRight, Github, Linkedin} from "lucide-react";
 import {GitLabIcon} from "@/components/icons/GitLabIcon";
 import {useTranslation} from "react-i18next";
 import {HorizonBloom} from "@/components/HorizonBloom";
@@ -17,16 +18,19 @@ export const HeroSection = () => {
     const socialLinks = [
         {
             icon: Linkedin,
+            motion: "icon-motion-linkedin",
             href: "https://www.linkedin.com/in/ucgfilho/",
             label: "LinkedIn",
         },
         {
             icon: Github,
+            motion: "icon-motion-github",
             href: "https://github.com/ucgfilho",
             label: "GitHub",
         },
         {
             icon: GitLabIcon,
+            motion: "icon-motion-gitlab",
             href: "https://gitlab.com/ucgfilho",
             label: "GitLab",
         },
@@ -86,13 +90,13 @@ export const HeroSection = () => {
                                 <Button variant="default" size="lg" className="w-full sm:w-auto" asChild>
                                     <a href="#projects" className="group">
                                         <span>{t("hero.viewProjects")}</span>
-                                        <ArrowRight className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-1" aria-hidden="true"/>
+                                        <ArrowRight className="w-4 h-4 icon-motion-next" aria-hidden="true"/>
                                     </a>
                                 </Button>
                                 <Button variant="outline" size="lg" className="w-full sm:w-auto bg-surface-container/90 border-border-strong" asChild>
                                     <a href="#contact">
                                         <span>{t("hero.contact")}</span>
-                                        <Mail className="w-4 h-4" aria-hidden="true"/>
+                                        <AnimatedMailIcon className="w-4 h-4"/>
                                     </a>
                                 </Button>
                             </div>
@@ -106,9 +110,9 @@ export const HeroSection = () => {
                                         target="_blank"
                                         rel="noopener noreferrer"
                                         aria-label={t("hero.visitProfile", {platform: social.label})}
-                                        className="min-w-[44px] min-h-[44px] inline-flex items-center justify-center rounded-lg border border-border-strong bg-surface-container/90 backdrop-blur-sm text-foreground/90 hover:text-background hover:bg-foreground hover:border-foreground transition-colors duration-200 cursor-pointer"
+                                        className="min-w-[44px] min-h-[44px] inline-flex items-center justify-center rounded-lg border border-border-strong bg-surface-container/90 backdrop-blur-sm text-foreground/90 hover:text-background hover:bg-foreground hover:border-foreground cursor-pointer"
                                     >
-                                        <social.icon className="w-4 h-4" aria-hidden="true"/>
+                                        <social.icon className={`w-4 h-4 ${social.motion}`} aria-hidden="true"/>
                                     </a>
                                 ))}
                             </div>

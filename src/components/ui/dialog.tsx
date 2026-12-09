@@ -44,7 +44,7 @@ const DialogContent = React.forwardRef<
             {children}
             <DialogPrimitive.Close
                 className="absolute right-2 top-2 flex size-11 items-center justify-center rounded-lg border border-border-strong bg-surface-elevated text-foreground transition-colors hover:bg-surface-container-high disabled:pointer-events-none">
-                <X className="h-4 w-4"/>
+                <X className="icon-motion-close h-4 w-4"/>
                 <span className="sr-only">{closeLabel}</span>
             </DialogPrimitive.Close>
         </DialogPrimitive.Content>
