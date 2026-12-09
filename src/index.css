@@ -180,7 +180,12 @@
     scroll-behavior: smooth;
     font-size: 16px;
     scroll-padding-top: calc(var(--site-header-height) + env(safe-area-inset-top) + 0.75rem);
+    scroll-behavior: smooth;
     color-scheme: dark;
+  }
+
+  main section[id] .section-header-editorial h2 {
+    scroll-margin-top: calc(var(--site-header-height) + env(safe-area-inset-top) + 0.75rem);
   }
 
   @media (min-width: 768px) {

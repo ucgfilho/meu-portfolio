@@ -26,6 +26,24 @@ export const Navigation = () => {
     { label: t("nav.contact"), href: "#contact" },
   ];
 
+  const navigateToSection = (event: React.MouseEvent<HTMLAnchorElement>) => {
+    const link = event.currentTarget;
+    const targetId = link.hash.slice(1);
+    const target = document.getElementById(targetId);
+    if (!target) return;
+
+    event.preventDefault();
+    setIsMobileMenuOpen(false);
+    window.history.pushState(null, "", link.hash);
+    requestAnimationFrame(() => {
+      const heading = target.querySelector(".section-header-editorial h2") ?? target;
+      heading.scrollIntoView({
+        behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth",
+        block: "start",
+      });
+    });
+  };
+
   useEffect(() => {
     const handleScroll = () => {
       const scrollTop =
@@ -107,6 +125,7 @@ export const Navigation = () => {
                 <a
                   key={item.href}
                   href={item.href}
+                  onClick={navigateToSection}
                   aria-current={isActive ? "location" : undefined}
                   className={`relative inline-flex items-center min-h-[40px] px-3.5 py-2 text-sm font-medium transition-colors duration-200 rounded-lg ${
                     isActive
@@ -182,13 +201,13 @@ export const Navigation = () => {
                   <a
                     key={item.href}
                     href={item.href}
+                    onClick={navigateToSection}
                     aria-current={isActive ? "location" : undefined}
                     className={`flex items-center px-4 py-2 min-h-[48px] text-base font-medium rounded-lg border border-transparent transition-colors duration-200 ${
                       isActive
                         ? "text-foreground bg-surface-elevated border-border"
                         : "text-muted-foreground hover:text-foreground hover:bg-surface-container"
                     }`}
-                    onClick={() => setIsMobileMenuOpen(false)}
                   >
                     <span>{item.label}</span>
                   </a>
