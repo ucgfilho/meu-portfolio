@@ -3,7 +3,7 @@ import {useTranslation} from "react-i18next";
 /* =============================================================================
    AboutSection - Swiss Editorial Technical Design System
    - Semantic h2 heading with editorial index
-   - Asymmetric 12-column layout (4-col portrait frame + 8-col structured prose)
+   - Asymmetric 12-column layout (4-col portrait + 8-col structured prose)
    - Lead paragraph differentiation + 2-column technical bio breakdown
    ============================================================================= */
 
@@ -24,26 +24,22 @@ export const AboutSection = () => {
                     <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-10 lg:gap-14 items-start">
                         {/* Profile Image — 4 Columns */}
                         <div className="lg:col-span-4">
-                            <div className="relative p-2 border border-border-strong bg-surface-container rounded-lg max-w-60 sm:max-w-sm mx-auto lg:mx-0">
-                                <div className="relative overflow-hidden aspect-[3/4] bg-surface rounded-md">
-                                    <picture>
-                                        <source
-                                            type="image/webp"
-                                            srcSet="/images/profile-photo-320.webp 320w, /images/profile-photo-540.webp 540w, /images/profile-photo-640.webp 640w"
-                                            sizes="(max-width: 639px) 222px, 368px"
-                                        />
-                                        <img
-                                            src="/images/profile-photo.png"
-                                            alt={t("about.imageAlt")}
-                                            loading="lazy"
-                                            decoding="async"
-                                            width={368}
-                                            height={491}
-                                            className="w-full h-full object-cover"
-                                        />
-                                    </picture>
-                                </div>
-                            </div>
+                            <picture className="mx-auto block max-w-60 sm:max-w-sm lg:mx-0">
+                                <source
+                                    type="image/webp"
+                                    srcSet="/images/profile-photo-320.webp 320w, /images/profile-photo-540.webp 540w, /images/profile-photo-640.webp 640w"
+                                    sizes="(max-width: 639px) 240px, 384px"
+                                />
+                                <img
+                                    src="/images/profile-photo.png"
+                                    alt={t("about.imageAlt")}
+                                    loading="lazy"
+                                    decoding="async"
+                                    width={384}
+                                    height={512}
+                                    className="aspect-[3/4] h-auto w-full rounded-lg object-cover"
+                                />
+                            </picture>
                         </div>
 
                         {/* Editorial Bio Content — 8 Columns */}
