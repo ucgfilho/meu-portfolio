@@ -268,12 +268,12 @@ export const ProjectDossier = ({ project }: { project: ProjectCaseItem }) => {
           </div>
         </div>
 
-        {/* Problema, solução e stack */}
+        {/* Descrição, solução e stack */}
         <div className="lg:col-span-5 min-w-0 flex flex-col justify-between gap-6">
           <div className="space-y-6">
             <div>
               <h4 className="text-sm font-semibold text-foreground mb-1.5">
-                {t("projects.labels.problem")}
+                {t("projects.labels.description")}
               </h4>
               <p className="text-[15px] sm:text-base text-muted-foreground leading-[1.68] max-w-[58ch]">
                 {project.problem}

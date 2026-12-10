@@ -15,7 +15,6 @@ export const AnimatedMailIcon = ({className = ""}: {className?: string}) => (
         </g>
         <g className="mail-open">
             <path d="m2 10 9-7a1.6 1.6 0 0 1 2 0l9 7" />
-            <path className="mail-letter" d="M8 13V8h8v5" />
             <path d="m2 10 10 6 10-6v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z" />
         </g>
     </svg>

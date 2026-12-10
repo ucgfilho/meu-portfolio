@@ -18,7 +18,7 @@
   :root {
     --icon-duration: 400ms;
     --icon-duration-sequence: 500ms;
-    --icon-easing: cubic-bezier(0.2, 0, 0, 1);
+    --icon-easing: cubic-bezier(0.4, 0, 0.2, 1);
   }
 
   .icon-motion-next { --icon-keyframes: icon-next; }
@@ -26,7 +26,6 @@
   .icon-motion-top { --icon-keyframes: icon-top; }
   .icon-motion-external { --icon-keyframes: icon-external; }
   .icon-motion-dropdown { --icon-keyframes: icon-dropdown; }
-  .icon-motion-close { --icon-keyframes: icon-close; }
   .icon-motion-github { --icon-keyframes: icon-github; }
   .icon-motion-gitlab { --icon-keyframes: icon-gitlab; }
   .icon-motion-linkedin { --icon-keyframes: icon-linkedin; }
@@ -39,12 +38,14 @@
   .icon-motion-menu > :nth-child(3) { --icon-keyframes: icon-menu-bottom; }
   .mail-closed { --icon-keyframes: icon-mail-closed; }
   .mail-open { --icon-keyframes: icon-mail-open; }
-  .mail-letter { --icon-keyframes: icon-mail-letter; }
 
   [data-icon-motion-active]
     :where([class*="icon-motion-"], .download-arrow, .icon-motion-expand > *,
-      .icon-motion-menu > *, .mail-closed, .mail-open, .mail-letter) {
+      .icon-motion-menu > *, .mail-closed, .mail-open) {
     animation: var(--icon-keyframes, none) var(--icon-duration) var(--icon-easing) both paused;
+    transform-box: fill-box;
+    transform-origin: center;
+    shape-rendering: geometricPrecision;
   }
 
   [data-icon-motion-active] .icon-motion-flag::after {
@@ -87,10 +88,6 @@
   50% { transform: translateY(1px); }
 }
 
-@keyframes icon-close {
-  50% { transform: rotate(12deg); }
-}
-
 @keyframes icon-menu-top {
   50% { transform: translateY(-1px); }
 }
@@ -115,11 +112,6 @@
 @keyframes icon-mail-open {
   0%, 100% { opacity: 0; }
   26%, 74% { opacity: 1; }
-}
-
-@keyframes icon-mail-letter {
-  0%, 100% { transform: translateY(3px); }
-  45%, 60% { transform: translateY(0); }
 }
 
 @keyframes icon-github {

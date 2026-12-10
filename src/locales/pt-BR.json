@@ -36,7 +36,7 @@
     "title": "Sobre Mim",
     "bio1": "Sou Desenvolvedor Back-End com atuação em ecossistemas serverless de automação de auditorias. Desenvolvo e mantenho crawlers que consultam portais judiciais, juntas comerciais, órgãos públicos e serviços municipais para emitir certidões, acompanhar pedidos e capturar boletos e processos.",
     "bio2": "Trabalho no ciclo técnico completo com parametrizações JSON executadas pelo Puppeteer, integrações REST, CAPTCHA e proxy. O fluxo inclui download e persistência de artefatos no Amazon S3, identificação documental e leitores TypeScript que extraem e validam dados de PDFs com regex, OCR e regras de negócio.",
-    "bio3": "Também investigo falhas de produção cruzando DOM renderizado, logs, payloads e relacionamentos entre auditoria, certidão, elemento e task. Valido correções com Jest, execução focada em homologação e evidência do arquivo persistido, aplicando a disciplina de QA que desenvolvi no SGDoctor.",
+    "bio3": "Também investigo falhas de produção cruzando DOM renderizado, logs, payloads e relacionamentos entre auditoria, certidão, elemento e task. Valido correções com Jest, execução focada em homologação e evidência do arquivo persistido, aplicando a disciplina de QA desenvolvida nos projetos dos quais participo.",
     "goalTitle": "Foco profissional",
     "goalDescription": "Desenvolvimento back-end aplicado a integrações, automação documental e confiabilidade de processos.",
     "differentialTitle": "Visão de qualidade",
@@ -79,7 +79,7 @@
       "nextSlide": "Próxima captura de {{projectName}}"
     },
     "labels": {
-      "problem": "Problema",
+      "description": "Descrição",
       "solution": "Como foi feito",
       "stack": "Stack",
       "modules": "Módulos"

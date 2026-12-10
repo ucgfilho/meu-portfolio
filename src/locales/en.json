@@ -36,7 +36,7 @@
     "title": "About Me",
     "bio1": "I'm a Backend Developer working on a serverless audit automation ecosystem. I develop and maintain crawlers that interact with court portals, boards of trade, public agencies, and municipal services to issue certificates, track requests, and capture payment slips and case records.",
     "bio2": "I work across the full technical lifecycle with JSON workflows executed by Puppeteer, REST integrations, CAPTCHA, and proxies. The pipeline includes downloading and persisting artifacts in Amazon S3, document identification, and TypeScript readers that extract and validate PDF data through regex, OCR, and business rules.",
-    "bio3": "I also troubleshoot production issues by correlating rendered DOM state, logs, payloads, and relationships among audits, certificates, entities, and tasks. I validate fixes with Jest, focused staging runs, and persisted-file evidence, applying the QA discipline I developed while working on SGDoctor.",
+    "bio3": "I also troubleshoot production issues by correlating rendered DOM state, logs, payloads, and relationships among audits, certificates, entities, and tasks. I validate fixes with Jest, focused staging runs, and persisted-file evidence, applying the QA discipline developed in the projects I participate in.",
     "goalTitle": "Professional focus",
     "goalDescription": "Backend development applied to integrations, document automation, and process reliability.",
     "differentialTitle": "Quality mindset",
@@ -79,7 +79,7 @@
       "nextSlide": "Next screenshot of {{projectName}}"
     },
     "labels": {
-      "problem": "Problem",
+      "description": "Description",
       "solution": "How it was built",
       "stack": "Stack",
       "modules": "Modules"

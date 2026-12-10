@@ -171,7 +171,7 @@ export const Navigation = () => {
               aria-controls="mobile-navigation-menu"
             >
               {isMobileMenuOpen ? (
-                <X className="icon-motion-close w-5 h-5" aria-hidden="true" />
+                <X className="w-5 h-5" aria-hidden="true" />
               ) : (
                 <Menu className="icon-motion-menu w-5 h-5" aria-hidden="true" />
               )}
