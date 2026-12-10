@@ -223,11 +223,11 @@
       "modules": [
         {
           "title": "Selección",
-          "caption": "Haz clic en el elemento y míralo resaltado en la página."
+          "caption": "El campo de búsqueda seleccionado aparece resaltado en la vitrina de SigDelas."
         },
         {
           "title": "Resultado",
-          "caption": "XPath, estrategia, confianza y HTML del elemento."
+          "caption": "XPath generado a partir del campo de búsqueda de SigDelas, con la estrategia, el nivel de confianza y el HTML del elemento."
         },
         {
           "title": "Firefox Add-ons",

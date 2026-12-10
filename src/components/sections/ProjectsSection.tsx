@@ -21,7 +21,7 @@ const MODULE_IMAGES = {
   sgdoctor: ["login", "agenda", "prontuario", "assinatura", "estoque"],
   portdata: ["visao-geral", "configuracoes", "orquestracao", "resultados"],
   microsservico: ["arquitetura-openapi", "autenticacao-rbac", "catalogo-produtos"],
-  xpathCatcher: ["inspecao-dom", "popup-estrategia", "firefox-addons"],
+  xpathCatcher: ["inspecao-dom", "inspecao-dom", "firefox-addons"],
 } as const;
 
 const IMAGE_DIR = {

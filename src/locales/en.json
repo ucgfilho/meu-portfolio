@@ -223,11 +223,11 @@
       "modules": [
         {
           "title": "Selection",
-          "caption": "Click an element and see it highlighted on the page."
+          "caption": "The selected search field is highlighted in the SigDelas storefront."
         },
         {
           "title": "Result",
-          "caption": "XPath, strategy, confidence and the element's HTML."
+          "caption": "XPath generated from the SigDelas search field, with the strategy, confidence level and the element's HTML."
         },
         {
           "title": "Firefox Add-ons",
