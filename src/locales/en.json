@@ -269,7 +269,7 @@
           "Structured the C# orchestration layer responsible for audit distribution and task lifecycle management, implementing retry controls, SQS queue management, and SQL Server persistence, with JSON-parameterized crawlers and TypeScript readers (Puppeteer, REST APIs, regex, CAPTCHA solving, PDF manipulation, and modal handling), validated by integration tests in local and staging environments executed via AWS Lambda.",
           "Reduced execution time of specific workflows by up to 23% and decreased failures and manual interventions in automations by 20% to 30%, delivering more than 40 production improvements in the first months of the project across more than 20 components (C# backend services, TypeScript crawlers, and invoice readers), saving an estimated dozens of monthly hours in operations and rework for the team."
         ],
-        "logo": "/images/companies/port-louis.png"
+        "logo": "/images/companies/port-louis-red.svg"
       },
       {
         "company": "CPDS – Centro de Pesquisa e Desenvolvimento de Software",

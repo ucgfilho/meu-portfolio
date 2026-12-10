@@ -269,7 +269,7 @@
           "Estruturei a camada de orquestração em C# responsável pela distribuição de auditorias e pelo ciclo de vida das tasks, implementando controle de retries, gestão de filas SQS e persistência em SQL Server, com crawlers parametrizados em JSON e leitores em TypeScript (Puppeteer, APIs REST, regex, resolução de CAPTCHA, manipulação de PDFs e tratamento de modais), validados por testes integrados em ambiente local e de homologação executados via AWS Lambda.",
           "Reduzi em até 23% o tempo de execução de fluxos específicos e diminuí entre 20% e 30% as falhas e intervenções manuais nas automações, entregando mais de 40 melhorias em produção nos primeiros meses de projeto, distribuídas em mais de 20 componentes (serviços C# de backend, crawlers TypeScript e leitores de notas fiscais), gerando economia estimada em dezenas de horas mensais de operação e retrabalho para a equipe."
         ],
-        "logo": "/images/companies/port-louis.png"
+        "logo": "/images/companies/port-louis-red.svg"
       },
       {
         "company": "CPDS – Centro de Pesquisa e Desenvolvimento de Software",
