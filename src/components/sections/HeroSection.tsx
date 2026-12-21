@@ -39,51 +39,52 @@ export const HeroSection = () => {
     return (
         <section className="relative overflow-hidden">
             <HorizonBloom
-                colors={["#FF9FFC", "#5227FF"]}
-                horizon={0.72}
+                colors={["#F2EDE4", "#C89D54"]}
+                horizon={0.84}
                 curvature={1}
                 tilt={0}
                 sunPosition={0.15}
                 sunrise={1}
-                spread={0.4}
-                atmosphere={1}
-                thickness={1}
-                rim={1}
-                flare={1}
-                airglow={0.5}
-                clouds={0.5}
-                stars={0.5}
-                aurora={1}
-                speed={0.5}
-                drift={0.5}
-                parallax={0.5}
-                bloom={0.5}
-                grain={0.25}
+                spread={0.38}
+                atmosphere={0.85}
+                thickness={0.9}
+                rim={0.9}
+                flare={0.7}
+                airglow={0.35}
+                clouds={0.4}
+                stars={0.4}
+                aurora={0.35}
+                speed={0.4}
+                drift={0.4}
+                parallax={0.4}
+                bloom={0.35}
+                grain={0.2}
                 interactive
                 intro
                 className="min-h-0"
             >
-                <div className="min-h-[100svh] sm:min-h-[calc(100svh-4rem)] pt-[calc(var(--site-header-height)+env(safe-area-inset-top)+1.5rem)] pb-10 sm:pt-28 sm:pb-16 md:pt-36 md:pb-24 flex flex-col justify-center">
+                <div className="min-h-[100svh] sm:min-h-[calc(100svh-4rem)] pt-[calc(var(--site-header-height)+env(safe-area-inset-top)+1.25rem)] pb-12 sm:pt-24 sm:pb-20 md:pt-28 md:pb-24 flex flex-col justify-center">
                     <div className="container mx-auto">
                         <div className="flex flex-col items-center text-center max-w-3xl mx-auto">
                             {/* Greeting */}
-                            <span className="text-xs sm:text-sm font-medium uppercase tracking-[0.16em] text-foreground/80 mb-3">
+                            <span className="text-sm sm:text-base font-medium text-foreground/80 mb-2">
                                 {t("hero.greeting")}
                             </span>
 
                             {/* Name - Display Typography */}
-                            <h1 className="text-display text-foreground mb-4">
+                            <h1 className="text-display text-foreground mb-3">
                                 {t("hero.name")}
                             </h1>
 
                             {/* Role Subtitle */}
-                            <div className="flex items-center justify-center gap-2 sm:gap-3 mb-6 sm:mb-8">
-                                <span aria-hidden="true" className="w-3 sm:w-6 h-[2px] bg-foreground shrink-0"/>
-                                <p className="font-display text-xl sm:text-2xl md:text-3xl font-medium text-foreground tracking-tight">
-                                    {t("hero.title")}
-                                </p>
-                                <span aria-hidden="true" className="w-3 sm:w-6 h-[2px] bg-foreground shrink-0"/>
-                            </div>
+                            <p className="font-display text-xl sm:text-2xl md:text-3xl font-medium text-foreground/95 tracking-tight mb-4 sm:mb-5">
+                                {t("hero.title")}
+                            </p>
+
+                            {/* Concrete Value Summary */}
+                            <p className="max-w-2xl text-base sm:text-lg text-foreground/85 leading-relaxed mb-7 sm:mb-9">
+                                {t("hero.description")}
+                            </p>
 
                             {/* CTA Buttons */}
                             <div className="flex flex-wrap items-center justify-center gap-3.5 mb-6 sm:mb-10 w-full sm:w-auto">

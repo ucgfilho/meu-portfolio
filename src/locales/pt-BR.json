@@ -12,21 +12,23 @@
     "contact": "Contato",
     "downloadCv": "Baixar CV",
     "openMenu": "Abrir menu",
-    "closeMenu": "Fechar menu"
+    "closeMenu": "Fechar menu",
+    "skipToContent": "Pular para o conteúdo",
+    "scrollToTop": "Voltar ao topo"
   },
   "languageSwitcher": {
     "label": "Alternar idioma"
   },
   "notFound": {
-    "message": "Ops! Página não encontrada",
+    "message": "Esta página não existe ou mudou de endereço.",
     "returnHome": "Voltar para o início"
   },
   "hero": {
     "availableStatus": "Disponível para novas oportunidades",
-    "greeting": "Olá! Eu me chamo",
+    "greeting": "Olá, eu me chamo",
     "name": "Ubirajara Filho",
     "title": "Desenvolvedor Full-Stack",
-    "description": "Desenvolvo aplicações web de ponta a ponta, unindo interfaces claras a serviços e integrações confiáveis. Tenho experiência com plataformas clínicas, automação de processos e produtos que resolvem problemas reais.",
+    "description": "Desenvolvo aplicações web de ponta a ponta, da interface em Vue e React às APIs, regras de negócio e bancos de dados com Laravel, C# e .NET.",
     "viewProjects": "Ver Projetos",
     "contact": "Entrar em Contato",
     "scrollDown": "Role para baixo",
@@ -46,6 +48,30 @@
   "skills": {
     "title": "Tecnologias e Habilidades",
     "allTechnologies": "Minha stack",
+    "backendApis": "Back-end",
+    "apis": "APIs",
+    "groupDev": "Desenvolvimento",
+    "groupInfra": "Dados e Infraestrutura",
+    "groupQuality": "Qualidade",
+    "tests": "Testes",
+    "reportsManagement": "Relatórios e Gestão",
+    "subgroups": {
+      "base": "Base",
+      "runtime": "Runtime",
+      "security": "Autenticação & Acesso",
+      "realtime": "Tempo Real",
+      "relational": "Relacionais",
+      "nosql": "NoSQL",
+      "containers": "Containers",
+      "aws": "AWS",
+      "focusTests": "E2E & API",
+      "unitTests": "Unitário",
+      "mobileTests": "Mobile",
+      "loadTests": "Carga"
+    },
+    "frontend": "Front-end",
+    "cloudDevops": "Cloud e DevOps",
+    "testing": "Testes e Qualidade",
     "webTests": "Testes Web",
     "apiTests": "Testes de API",
     "mobileTests": "Testes Mobile",
@@ -227,7 +253,7 @@
         },
         {
           "title": "Resultado",
-          "caption": "XPath gerado a partir do campo de busca do SigDelas, com a estratégia, o nível de confiança e o HTML do elemento."
+          "caption": "Popup exibindo o XPath recomendado por atributo estável (href), o nível de confiança e o HTML do elemento."
         },
         {
           "title": "Firefox Add-ons",
@@ -252,7 +278,7 @@
     "degree": "Sistemas de Informação",
     "institution": "Universidade Estadual do Sudoeste da Bahia - UESB",
     "period": "2022 - 2026",
-    "status": "Cursando"
+    "status": "Concluído"
   },
   "experience": {
     "title": "Experiência Profissional",

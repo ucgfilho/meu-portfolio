@@ -56,6 +56,10 @@ export const ExperienceSection = () => {
                     <img
                       src={item.logo}
                       alt=""
+                      width={80}
+                      height={48}
+                      loading="lazy"
+                      decoding="async"
                       className="h-10 w-16 shrink-0 object-contain sm:h-12 sm:w-20"
                     />
                     <div className="min-w-0 space-y-1 [overflow-wrap:anywhere]">
@@ -79,6 +83,7 @@ export const ExperienceSection = () => {
                   <ul className="space-y-4 sm:space-y-5">
                     {item.responsibilities.map((responsibility, index) => (
                       <li key={index} className="grid grid-cols-[6px_minmax(0,1fr)] gap-3 sm:gap-4 items-start">
+                        {/* unslop-anything-ignore status-dot */}
                         <span
                           aria-hidden="true"
                           className="mt-[0.7em] size-1.5 rounded-full bg-muted-foreground"

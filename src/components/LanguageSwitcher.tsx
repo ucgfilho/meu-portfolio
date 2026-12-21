@@ -17,6 +17,7 @@ export const LanguageSwitcher = () => {
     const [isOpen, setIsOpen] = useState(false);
     const containerRef = useRef<HTMLDivElement>(null);
     const triggerRef = useRef<HTMLButtonElement>(null);
+    const itemRefs = useRef<(HTMLButtonElement | null)[]>([]);
 
     const currentLanguage =
         languages.find((lang) => lang.code === i18n.language) || languages[0];
@@ -30,6 +31,14 @@ export const LanguageSwitcher = () => {
     useEffect(() => {
         if (!isOpen) return;
 
+        const selectedIdx = Math.max(
+            0,
+            languages.findIndex((lang) => lang.code === i18n.language),
+        );
+        requestAnimationFrame(() => {
+            itemRefs.current[selectedIdx]?.focus();
+        });
+
         const handlePointerDown = (e: PointerEvent) => {
             if (containerRef.current && !containerRef.current.contains(e.target as Node)) {
                 setIsOpen(false);
@@ -41,7 +50,18 @@ export const LanguageSwitcher = () => {
                 e.preventDefault();
                 setIsOpen(false);
                 triggerRef.current?.focus();
+                return;
             }
+            if (!["ArrowDown", "ArrowUp", "Home", "End"].includes(e.key)) return;
+            e.preventDefault();
+            const activeIdx = itemRefs.current.findIndex((el) => el === document.activeElement);
+            const baseIdx = activeIdx >= 0 ? activeIdx : selectedIdx;
+            let nextIdx = baseIdx;
+            if (e.key === "ArrowDown") nextIdx = (baseIdx + 1) % languages.length;
+            else if (e.key === "ArrowUp") nextIdx = (baseIdx - 1 + languages.length) % languages.length;
+            else if (e.key === "Home") nextIdx = 0;
+            else if (e.key === "End") nextIdx = languages.length - 1;
+            itemRefs.current[nextIdx]?.focus();
         };
 
         document.addEventListener("pointerdown", handlePointerDown);
@@ -50,7 +70,7 @@ export const LanguageSwitcher = () => {
             document.removeEventListener("pointerdown", handlePointerDown);
             document.removeEventListener("keydown", handleKeyDown);
         };
-    }, [isOpen]);
+    }, [isOpen, i18n.language]);
 
     const changeLanguage = (langCode: string) => {
         i18n.changeLanguage(langCode);
@@ -101,11 +121,14 @@ export const LanguageSwitcher = () => {
                     aria-label={t("languageSwitcher.label")}
                     className="absolute left-0 sm:left-auto sm:right-0 mt-1.5 z-50 w-44 bg-surface-elevated border border-border-strong rounded-lg p-1 shadow-elevated"
                 >
-                    {languages.map((lang) => {
+                    {languages.map((lang, index) => {
                         const isSelected = i18n.language === lang.code;
                         return (
                             <button
                                 key={lang.code}
+                                ref={(el) => {
+                                    itemRefs.current[index] = el;
+                                }}
                                 type="button"
                                 role="menuitemradio"
                                 aria-checked={isSelected}

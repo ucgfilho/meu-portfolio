@@ -20,10 +20,10 @@ export const Navigation = () => {
 
   const navItems = [
     { label: t("nav.about"), href: "#about" },
-    { label: t("nav.education"), href: "#education" },
     { label: t("nav.experience"), href: "#experience" },
     { label: t("nav.skills"), href: "#skills" },
     { label: t("nav.projects"), href: "#projects" },
+    { label: t("nav.education"), href: "#education" },
     { label: t("nav.contact"), href: "#contact" },
   ];
 
@@ -118,6 +118,21 @@ export const Navigation = () => {
         }`}
       >
         <div className="container mx-auto flex items-center justify-between gap-3 h-[var(--site-header-height)]">
+          {/* Left Identity */}
+          <a
+            href="#main-content"
+            onClick={(event) => {
+              event.preventDefault();
+              window.scrollTo({
+                top: 0,
+                behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth",
+              });
+            }}
+            className="inline-flex min-h-[44px] items-center px-1 font-display text-sm font-semibold tracking-tight text-foreground sm:text-base lg:mr-2"
+          >
+            UF
+          </a>
+
           {/* Desktop Navigation */}
           <div className="hidden lg:flex items-center gap-1.5">
             {navItems.map((item) => {
@@ -184,8 +199,10 @@ export const Navigation = () => {
           className="lg:hidden absolute inset-x-0 top-full h-[calc(100dvh-var(--site-header-height)-env(safe-area-inset-top))]"
         >
           {/* Backdrop */}
-          <div
-            className="absolute inset-0 bg-background/90 backdrop-blur-md"
+          <button
+            type="button"
+            tabIndex={-1}
+            className="absolute inset-0 w-full h-full bg-background/90 backdrop-blur-md"
             onClick={() => {
               setIsMobileMenuOpen(false);
               menuButtonRef.current?.focus();

@@ -25,10 +25,6 @@ export const EducationSection = () => {
                     <div className="arch-panel border-border-strong/70 p-4 sm:p-8 lg:p-10 grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-start lg:items-center">
                         {/* Left metadata — Period & Status */}
                         <div className="lg:col-span-4 flex flex-wrap items-center gap-3">
-                            <span className="status-badge">
-                                <span className="status-dot" aria-hidden="true"/>
-                                {t("education.status")}
-                            </span>
                             <span className="inline-flex items-center gap-2 font-mono text-xs text-muted-foreground">
                                 <Calendar className="w-3.5 h-3.5 shrink-0" aria-hidden="true"/>
                                 {t("education.period")}

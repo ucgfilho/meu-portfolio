@@ -17,21 +17,18 @@ export const LanguagesSection = () => {
         {
             name: t("languagesSection.portuguese.name"),
             level: t("languagesSection.portuguese.level"),
-            proficiency: 100,
             code: "PT-BR",
             FlagIcon: BR,
         },
         {
             name: t("languagesSection.spanish.name"),
             level: t("languagesSection.spanish.level"),
-            proficiency: 85,
             code: "ES",
             FlagIcon: ES,
         },
         {
             name: t("languagesSection.english.name"),
             level: t("languagesSection.english.level"),
-            proficiency: 60,
             code: "EN",
             FlagIcon: US,
         },
@@ -49,17 +46,17 @@ export const LanguagesSection = () => {
                     </div>
 
                     {/* 3-Column Specification Strip */}
-                    <div className="grid grid-cols-1 sm:grid-cols-3 border-t border-l border-border-strong/70 rounded-lg overflow-hidden">
+                    <div className="grid grid-cols-1 sm:grid-cols-3 gap-px bg-border rounded-lg overflow-hidden">
                         {languages.map((lang) => (
                             <div
                                 key={lang.code}
-                                className="border-r border-b border-border-strong/70 p-4 sm:p-8 bg-surface-container hover:bg-surface-elevated transition-colors duration-200 flex flex-col justify-between gap-6"
+                                className="p-5 sm:p-7 bg-surface-container hover:bg-surface-elevated transition-colors duration-200 flex flex-col justify-between gap-5"
                             >
-                                {/* Top bar: SVG Flag & ISO code */}
-                                <div className="flex items-center justify-between gap-3">
+                                {/* Top bar: SVG Flag & ISO code grouped together */}
+                                <div className="flex items-center gap-2.5">
                                     <span
                                         aria-hidden="true"
-                                        className="w-7 h-5 overflow-hidden flex items-center justify-center border border-border-strong rounded-sm shrink-0"
+                                        className="w-7 h-5 overflow-hidden flex items-center justify-center rounded-sm shrink-0"
                                     >
                                         <lang.FlagIcon
                                             style={{width: "100%", height: "100%", display: "block"}}
@@ -67,25 +64,20 @@ export const LanguagesSection = () => {
                                     </span>
                                     <span
                                         aria-hidden="true"
-                                        className="font-mono text-xs font-medium text-muted-foreground tracking-wider"
+                                        className="font-mono text-xs font-medium text-muted-foreground"
                                     >
                                         {lang.code}
                                     </span>
                                 </div>
 
                                 {/* Name & Level */}
-                                <div className="pt-3 border-t border-border flex items-baseline justify-between gap-4">
-                                    <div>
-                                        <h3 className="text-lg sm:text-xl font-display font-semibold text-foreground mb-1">
-                                            {lang.name}
-                                        </h3>
-                                        <p className="text-sm text-muted-foreground font-medium">
-                                            {lang.level}
-                                        </p>
-                                    </div>
-                                    <span className="font-mono text-sm font-semibold text-foreground tabular-nums">
-                                        {lang.proficiency}%
-                                    </span>
+                                <div>
+                                    <h3 className="text-lg sm:text-xl font-display font-semibold text-foreground mb-1">
+                                        {lang.name}
+                                    </h3>
+                                    <p className="text-sm text-muted-foreground font-medium">
+                                        {lang.level}
+                                    </p>
                                 </div>
                             </div>
                         ))}

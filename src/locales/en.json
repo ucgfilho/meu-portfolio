@@ -12,21 +12,23 @@
     "contact": "Contact",
     "downloadCv": "Download CV",
     "openMenu": "Open menu",
-    "closeMenu": "Close menu"
+    "closeMenu": "Close menu",
+    "skipToContent": "Skip to content",
+    "scrollToTop": "Back to top"
   },
   "languageSwitcher": {
     "label": "Switch language"
   },
   "notFound": {
-    "message": "Oops! Page not found",
+    "message": "This page does not exist or has moved.",
     "returnHome": "Return to home"
   },
   "hero": {
     "availableStatus": "Available for new opportunities",
-    "greeting": "Hello! I'm",
+    "greeting": "Hello, I'm",
     "name": "Ubirajara Filho",
     "title": "Full-Stack Developer",
-    "description": "I build web applications from end to end, combining clear interfaces with reliable services and integrations. My experience includes clinical platforms, process automation, and products that solve real problems.",
+    "description": "I build end-to-end web applications, from Vue and React interfaces to APIs, business rules, and databases with Laravel, C#, and .NET.",
     "viewProjects": "View Projects",
     "contact": "Get in Touch",
     "scrollDown": "Scroll down",
@@ -46,6 +48,30 @@
   "skills": {
     "title": "Technical Skills",
     "allTechnologies": "My stack",
+    "backendApis": "Back-end",
+    "apis": "APIs",
+    "groupDev": "Development",
+    "groupInfra": "Data & Infrastructure",
+    "groupQuality": "Quality",
+    "tests": "Tests",
+    "reportsManagement": "Reports & Management",
+    "subgroups": {
+      "base": "Base",
+      "runtime": "Runtime",
+      "security": "Auth & Access",
+      "realtime": "Real-time",
+      "relational": "Relational",
+      "nosql": "NoSQL",
+      "containers": "Containers",
+      "aws": "AWS",
+      "focusTests": "E2E & API",
+      "unitTests": "Unit",
+      "mobileTests": "Mobile",
+      "loadTests": "Load"
+    },
+    "frontend": "Front-end",
+    "cloudDevops": "Cloud & DevOps",
+    "testing": "Testing & Quality",
     "webTests": "Web Tests",
     "apiTests": "API Tests",
     "mobileTests": "Mobile Tests",
@@ -227,7 +253,7 @@
         },
         {
           "title": "Result",
-          "caption": "XPath generated from the SigDelas search field, with the strategy, confidence level and the element's HTML."
+          "caption": "Popup displaying the recommended XPath by stable attribute (href), confidence level, and the element's HTML."
         },
         {
           "title": "Firefox Add-ons",
@@ -252,7 +278,7 @@
     "degree": "Information Systems",
     "institution": "State University of Southwest Bahia - UESB",
     "period": "2022 - 2026",
-    "status": "In Progress"
+    "status": "Completed"
   },
   "experience": {
     "title": "Professional Experience",

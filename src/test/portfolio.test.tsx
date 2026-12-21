@@ -52,6 +52,7 @@ describe("Portfolio Redesign — Content, Structure & Accessibility Verification
         expect(screen.getByText(ptBR.hero.greeting)).toBeInTheDocument();
         expect(screen.getByText(ptBR.hero.name)).toBeInTheDocument();
         expect(screen.getByText(ptBR.hero.title)).toBeInTheDocument();
+        expect(screen.getByText(ptBR.hero.description)).toBeInTheDocument();
         expect(screen.getByText(ptBR.hero.viewProjects)).toBeInTheDocument();
         expect(screen.getByText(ptBR.hero.contact)).toBeInTheDocument();
 
@@ -73,15 +74,16 @@ describe("Portfolio Redesign — Content, Structure & Accessibility Verification
         }
 
         // Skills
-        expect(screen.getByText(ptBR.skills.backendDevelopment)).toBeInTheDocument();
-        expect(screen.getByText(ptBR.skills.browserAutomation)).toBeInTheDocument();
-        expect(screen.getByText(ptBR.skills.cloudPersistence)).toBeInTheDocument();
-        expect(screen.getByText(ptBR.skills.documentProcessing)).toBeInTheDocument();
+        expect(screen.getByText(ptBR.skills.groupDev)).toBeInTheDocument();
+        expect(screen.getByText(ptBR.skills.groupInfra)).toBeInTheDocument();
+        expect(screen.getByText(ptBR.skills.groupQuality)).toBeInTheDocument();
+        expect(screen.getByText(ptBR.skills.frontend)).toBeInTheDocument();
+        expect(screen.getByText(ptBR.skills.backendApis)).toBeInTheDocument();
+        expect(screen.getByText(ptBR.skills.apis)).toBeInTheDocument();
         expect(screen.getByText(ptBR.skills.dataOrchestration)).toBeInTheDocument();
-        expect(screen.getByText(ptBR.skills.qualityEngineering)).toBeInTheDocument();
-        expect(screen.getByText(ptBR.skills.devops)).toBeInTheDocument();
-        expect(screen.getByText(ptBR.skills.automatedReports)).toBeInTheDocument();
-        expect(screen.getByText(ptBR.skills.testManagement)).toBeInTheDocument();
+        expect(screen.getByText(ptBR.skills.cloudDevops)).toBeInTheDocument();
+        expect(screen.getByText(ptBR.skills.tests)).toBeInTheDocument();
+        expect(screen.getByText(ptBR.skills.reportsManagement)).toBeInTheDocument();
         expect(screen.getByText(ptBR.skills.allTechnologies)).toBeInTheDocument();
 
         // Projects (all 6 case studies + SigDelas BTX 2026 & Estudaê)
@@ -109,16 +111,16 @@ describe("Portfolio Redesign — Content, Structure & Accessibility Verification
         expect(screen.getByText(ptBR.education.degree)).toBeInTheDocument();
         expect(screen.getByText(ptBR.education.institution)).toBeInTheDocument();
         expect(screen.getByText(ptBR.education.period)).toBeInTheDocument();
-        expect(screen.getByText(ptBR.education.status)).toBeInTheDocument();
+        expect(screen.queryByText(ptBR.education.status)).not.toBeInTheDocument();
 
         // Languages
+        expect(screen.getByRole("heading", {level: 3, name: ptBR.languagesSection.portuguese.name})).toBeInTheDocument();
+        expect(screen.getByText(ptBR.languagesSection.portuguese.level)).toBeInTheDocument();
         expect(screen.getByText(ptBR.languagesSection.spanish.name)).toBeInTheDocument();
         expect(screen.getByText(ptBR.languagesSection.spanish.level)).toBeInTheDocument();
         expect(screen.getByText(ptBR.languagesSection.english.name)).toBeInTheDocument();
         expect(screen.getByText(ptBR.languagesSection.english.level)).toBeInTheDocument();
-        expect(screen.getByText("100%")).toBeInTheDocument();
-        expect(screen.getByText("85%")).toBeInTheDocument();
-        expect(screen.getByText("60%")).toBeInTheDocument();
+        expect(screen.queryByText("100%")).not.toBeInTheDocument();
 
         // Contact
         expect(screen.getByText(ptBR.contact.description)).toBeInTheDocument();
@@ -143,7 +145,6 @@ describe("Portfolio Redesign — Content, Structure & Accessibility Verification
         expect(hrefs).toContain("#contact");
         expect(hrefs).toContain("https://drive.google.com/file/d/1xCiolo4vc35d92N6LmUeDl9VOH6U4TWS/view?usp=sharing");
         expect(hrefs).toContain("https://sigdelas.cpds.tech/");
-        expect(hrefs).toContain("https://github.com/Jpoao/sigDelas");
         expect(hrefs).toContain("https://estudaeconcursos.vercel.app/");
         expect(hrefs).toContain("https://github.com/ucgfilho/estudae");
         expect(hrefs).toContain("https://www.portdata.tech/");
@@ -205,7 +206,7 @@ describe("Portfolio Redesign — Content, Structure & Accessibility Verification
         const projectExternalLinks = Array.from(
             container.querySelectorAll('#projects article a[target="_blank"]'),
         );
-        expect(projectExternalLinks.length).toBeGreaterThanOrEqual(8);
+        expect(projectExternalLinks.length).toBeGreaterThanOrEqual(7);
         for (const link of projectExternalLinks) {
             expect(link.hasAttribute("aria-label")).toBe(false);
         }

@@ -116,7 +116,10 @@ export const ProjectDossier = ({ project }: { project: ProjectCaseItem }) => {
     >
       <header className="flex flex-col lg:flex-row lg:items-start lg:justify-between gap-4 sm:gap-5 pb-5 sm:pb-6 border-b border-border">
         <div className="min-w-0 max-w-[62ch]">
-          <h3 className="text-xl sm:text-2xl font-display font-semibold text-foreground">
+          <h3
+            id={`${project.anchorId}-heading`}
+            className="text-xl sm:text-2xl font-display font-semibold text-foreground"
+          >
             {project.name}
           </h3>
           <p className="mt-2 text-base text-foreground/95 leading-[1.65]">
@@ -124,7 +127,6 @@ export const ProjectDossier = ({ project }: { project: ProjectCaseItem }) => {
           </p>
           {project.hackathon && (
             <p className="mt-3.5 status-badge border-status-online/50 bg-status-online/10">
-              <span className="status-dot" aria-hidden="true" />
               <span>{project.hackathon.badge}</span>
             </p>
           )}
@@ -137,6 +139,7 @@ export const ProjectDossier = ({ project }: { project: ProjectCaseItem }) => {
                 href={project.liveUrl}
                 target="_blank"
                 rel="noopener noreferrer"
+                aria-describedby={`${project.anchorId}-heading`}
                 className="group"
               >
                 <span>{t(`projects.actions.${project.liveLabelKey ?? "livePlatform"}`)}</span>
@@ -155,6 +158,7 @@ export const ProjectDossier = ({ project }: { project: ProjectCaseItem }) => {
                 href={project.repoUrl}
                 target="_blank"
                 rel="noopener noreferrer"
+                aria-describedby={`${project.anchorId}-heading`}
                 className="group"
               >
                 <Github className="icon-motion-github w-4 h-4 shrink-0" aria-hidden="true" />
@@ -206,7 +210,7 @@ export const ProjectDossier = ({ project }: { project: ProjectCaseItem }) => {
                     aria-label={t("projects.actions.expandPreview", {
                       moduleName: mod.title,
                     })}
-                    className="block w-full cursor-zoom-in focus-visible:outline-none focus-visible:ring-0"
+                    className="block w-full cursor-zoom-in focus-visible:-outline-offset-2"
                   >
                     <img
                       src={mod.image}

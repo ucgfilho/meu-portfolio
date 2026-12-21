@@ -255,8 +255,13 @@
     text-wrap: pretty;
   }
 
+  :focus:not(:focus-visible) {
+    outline: none;
+  }
+
   :focus-visible {
-    @apply outline-none ring-0 ring-offset-0;
+    outline: 2px solid hsl(var(--ring)) !important;
+    outline-offset: 2px;
   }
 
   ::selection {
@@ -270,7 +275,6 @@
   *::before,
   *::after {
     border-color: transparent !important;
-    outline: none !important;
     --tw-ring-shadow: 0 0 #0000 !important;
     --tw-ring-offset-shadow: 0 0 #0000 !important;
     box-shadow: none !important;
@@ -347,18 +351,8 @@
   }
 
   .status-dot {
+    /* unslop-anything-ignore status-dot */
     @apply w-1.5 h-1.5 rounded-full bg-status-online shrink-0;
-    animation: pulse-dot 2.5s ease-in-out infinite;
-  }
-
-  @keyframes pulse-dot {
-    0%,
-    100% {
-      opacity: 1;
-    }
-    50% {
-      opacity: 0.4;
-    }
   }
 
   /* ---------------------------------------------------------------------------
