@@ -25,8 +25,8 @@
     "availableStatus": "Disponível para novas oportunidades",
     "greeting": "Olá! Eu me chamo",
     "name": "Ubirajara Filho",
-    "title": "Desenvolvedor Back-End",
-    "description": "Desenvolvo automações documentais de ponta a ponta: navegação em portais públicos, emissão e captura de certidões e boletos, persistência em S3 e leitura estruturada de PDFs.",
+    "title": "Desenvolvedor Full Stack",
+    "description": "Desenvolvo aplicações web de ponta a ponta, unindo interfaces claras a serviços e integrações confiáveis. Tenho experiência com plataformas clínicas, automação de processos e produtos que resolvem problemas reais.",
     "viewProjects": "Ver Projetos",
     "contact": "Entrar em Contato",
     "scrollDown": "Role para baixo",
@@ -34,14 +34,14 @@
   },
   "about": {
     "title": "Sobre Mim",
-    "bio1": "Sou Desenvolvedor Back-End com atuação em ecossistemas serverless de automação de auditorias. Desenvolvo e mantenho crawlers que consultam portais judiciais, juntas comerciais, órgãos públicos e serviços municipais para emitir certidões, acompanhar pedidos e capturar boletos e processos.",
-    "bio2": "Trabalho no ciclo técnico completo com parametrizações JSON executadas pelo Puppeteer, integrações REST, CAPTCHA e proxy. O fluxo inclui download e persistência de artefatos no Amazon S3, identificação documental e leitores TypeScript que extraem e validam dados de PDFs com regex, OCR e regras de negócio.",
-    "bio3": "Também investigo falhas de produção cruzando DOM renderizado, logs, payloads e relacionamentos entre auditoria, certidão, elemento e task. Valido correções com Jest, execução focada em homologação e evidência do arquivo persistido, aplicando a disciplina de QA desenvolvida nos projetos dos quais participo.",
+    "bio1": "Sou desenvolvedor full stack e gosto de acompanhar um produto por todo o caminho, da interface às regras de negócio e integrações. Já trabalhei em plataformas clínicas e em sistemas de automação usados para consultar serviços públicos e organizar documentos.",
+    "bio2": "No front-end, construo interfaces com Vue, TypeScript e ferramentas do ecossistema web. No back-end, desenvolvo APIs, regras de negócio e integrações com Laravel, C# e .NET, além de trabalhar com bancos de dados e serviços de nuvem.",
+    "bio3": "Também participo da investigação de problemas e da validação das entregas. Gosto de entender como as pessoas usam o produto, testar os fluxos importantes e acompanhar o comportamento da aplicação em produção para entregar soluções consistentes.",
     "goalTitle": "Foco profissional",
-    "goalDescription": "Desenvolvimento back-end aplicado a integrações, automação documental e confiabilidade de processos.",
+    "goalDescription": "Desenvolver produtos web completos, combinando boas interfaces, regras de negócio e integrações confiáveis.",
     "differentialTitle": "Visão de qualidade",
     "differentialDescription": "Experiência combinada em desenvolvimento, testes, análise de requisitos e diagnóstico de falhas em produção.",
-    "imageAlt": "Foto de Ubirajara Filho - Desenvolvedor Back-End"
+    "imageAlt": "Foto de Ubirajara Filho - Desenvolvedor Full Stack"
   },
   "skills": {
     "title": "Tecnologias e Habilidades",
@@ -51,7 +51,7 @@
     "mobileTests": "Testes Mobile",
     "performanceTests": "Testes de Performance",
     "automatedReports": "Relatórios Automatizados",
-    "backendDevelopment": "Desenvolvimento Back-End",
+    "backendDevelopment": "Desenvolvimento Full Stack",
     "automationIntegration": "Automação e Integrações",
     "browserAutomation": "Automação de Navegador",
     "cloudPersistence": "Cloud e Persistência",
@@ -260,9 +260,9 @@
     "items": [
       {
         "company": "Port Louis",
-        "role": "Desenvolvedor Back-End Júnior I",
+        "role": "Desenvolvedor Back-End — Freelancer",
         "location": "Remoto",
-        "period": "Jun/2026 – Ago/2026 (3 meses)",
+        "period": "Jun/2026 – Ago/2026",
         "isCurrent": false,
         "responsibilities": [
           "Ampliei em aproximadamente 35% a cobertura automatizada de órgãos públicos ao desenvolver e aprimorar mais de 15 fluxos de automação para emissão, captura e leitura de certidões, boletos, faturas e consultas em um ecossistema C#, .NET e TypeScript, integrando portais como TJRS, TRF1, TRF5, MPT, MPMT, TCU, CETESB, SEMAE e SAESA SCS.",
