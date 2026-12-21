@@ -25,7 +25,7 @@
     "availableStatus": "Available for new opportunities",
     "greeting": "Hello! I'm",
     "name": "Ubirajara Filho",
-    "title": "Full Stack Developer",
+    "title": "Full-Stack Developer",
     "description": "I build web applications from end to end, combining clear interfaces with reliable services and integrations. My experience includes clinical platforms, process automation, and products that solve real problems.",
     "viewProjects": "View Projects",
     "contact": "Get in Touch",
@@ -34,14 +34,14 @@
   },
   "about": {
     "title": "About Me",
-    "bio1": "I'm a full stack developer who enjoys following a product from its interface through to its business rules and integrations. I've worked on clinical platforms and automation systems that connect to public services and organize documents.",
+    "bio1": "I'm a full-stack developer who enjoys following a product from its interface through to its business rules and integrations. I've worked on clinical platforms and automation systems that connect to public services and organize documents.",
     "bio2": "On the front end, I build interfaces with Vue, TypeScript, and modern web tools. On the back end, I develop APIs, business rules, and integrations with Laravel, C#, and .NET, and work with databases and cloud services.",
     "bio3": "I also help investigate issues and validate releases. I like understanding how people use a product, testing its key workflows, and observing how it behaves in production so I can deliver dependable solutions.",
     "goalTitle": "Professional focus",
     "goalDescription": "Building complete web products by bringing together thoughtful interfaces, business rules, and reliable integrations.",
     "differentialTitle": "Quality mindset",
     "differentialDescription": "Combined experience in development, testing, requirements analysis, and production troubleshooting.",
-    "imageAlt": "Photo of Ubirajara Filho - Full Stack Developer"
+    "imageAlt": "Photo of Ubirajara Filho - Full-Stack Developer"
   },
   "skills": {
     "title": "Technical Skills",
@@ -51,7 +51,7 @@
     "mobileTests": "Mobile Tests",
     "performanceTests": "Performance Tests",
     "automatedReports": "Automated Reports",
-    "backendDevelopment": "Full Stack Development",
+    "backendDevelopment": "Full-Stack Development",
     "automationIntegration": "Automation & Integrations",
     "browserAutomation": "Browser Automation",
     "cloudPersistence": "Cloud & Persistence",
@@ -273,7 +273,7 @@
       },
       {
         "company": "CPDS – Centro de Pesquisa e Desenvolvimento de Software",
-        "role": "Full Stack Developer – Intern",
+        "role": "Full-Stack Developer – Intern",
         "location": "Hybrid",
         "period": "Jul/2025 – May/2026",
         "isCurrent": false,

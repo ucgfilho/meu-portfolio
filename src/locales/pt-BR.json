@@ -25,7 +25,7 @@
     "availableStatus": "Disponível para novas oportunidades",
     "greeting": "Olá! Eu me chamo",
     "name": "Ubirajara Filho",
-    "title": "Desenvolvedor Full Stack",
+    "title": "Desenvolvedor Full-Stack",
     "description": "Desenvolvo aplicações web de ponta a ponta, unindo interfaces claras a serviços e integrações confiáveis. Tenho experiência com plataformas clínicas, automação de processos e produtos que resolvem problemas reais.",
     "viewProjects": "Ver Projetos",
     "contact": "Entrar em Contato",
@@ -34,14 +34,14 @@
   },
   "about": {
     "title": "Sobre Mim",
-    "bio1": "Sou desenvolvedor full stack e gosto de acompanhar um produto por todo o caminho, da interface às regras de negócio e integrações. Já trabalhei em plataformas clínicas e em sistemas de automação usados para consultar serviços públicos e organizar documentos.",
+    "bio1": "Sou desenvolvedor full-stack e gosto de acompanhar um produto por todo o caminho, da interface às regras de negócio e integrações. Já trabalhei em plataformas clínicas e em sistemas de automação usados para consultar serviços públicos e organizar documentos.",
     "bio2": "No front-end, construo interfaces com Vue, TypeScript e ferramentas do ecossistema web. No back-end, desenvolvo APIs, regras de negócio e integrações com Laravel, C# e .NET, além de trabalhar com bancos de dados e serviços de nuvem.",
     "bio3": "Também participo da investigação de problemas e da validação das entregas. Gosto de entender como as pessoas usam o produto, testar os fluxos importantes e acompanhar o comportamento da aplicação em produção para entregar soluções consistentes.",
     "goalTitle": "Foco profissional",
     "goalDescription": "Desenvolver produtos web completos, combinando boas interfaces, regras de negócio e integrações confiáveis.",
     "differentialTitle": "Visão de qualidade",
     "differentialDescription": "Experiência combinada em desenvolvimento, testes, análise de requisitos e diagnóstico de falhas em produção.",
-    "imageAlt": "Foto de Ubirajara Filho - Desenvolvedor Full Stack"
+    "imageAlt": "Foto de Ubirajara Filho - Desenvolvedor Full-Stack"
   },
   "skills": {
     "title": "Tecnologias e Habilidades",
@@ -51,7 +51,7 @@
     "mobileTests": "Testes Mobile",
     "performanceTests": "Testes de Performance",
     "automatedReports": "Relatórios Automatizados",
-    "backendDevelopment": "Desenvolvimento Full Stack",
+    "backendDevelopment": "Desenvolvimento Full-Stack",
     "automationIntegration": "Automação e Integrações",
     "browserAutomation": "Automação de Navegador",
     "cloudPersistence": "Cloud e Persistência",
@@ -273,7 +273,7 @@
       },
       {
         "company": "CPDS – Centro de Pesquisa e Desenvolvimento de Software",
-        "role": "Desenvolvedor Full Stack – Estagiário",
+        "role": "Desenvolvedor Full-Stack – Estagiário",
         "location": "Híbrido",
         "period": "Jul/2025 – Mai/2026",
         "isCurrent": false,

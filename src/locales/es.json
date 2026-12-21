@@ -25,7 +25,7 @@
     "availableStatus": "Disponible para nuevas oportunidades",
     "greeting": "¡Hola! Me llamo",
     "name": "Ubirajara Filho",
-    "title": "Desarrollador Full Stack",
+    "title": "Desarrollador Full-Stack",
     "description": "Desarrollo aplicaciones web de principio a fin, combinando interfaces claras con servicios e integraciones confiables. Tengo experiencia con plataformas clínicas, automatización de procesos y productos que resuelven problemas reales.",
     "viewProjects": "Ver Proyectos",
     "contact": "Contactar",
@@ -34,14 +34,14 @@
   },
   "about": {
     "title": "Sobre Mí",
-    "bio1": "Soy desarrollador full stack y me gusta acompañar un producto en todo su recorrido, desde la interfaz hasta las reglas de negocio y las integraciones. He trabajado en plataformas clínicas y sistemas de automatización que consultan servicios públicos y organizan documentos.",
+    "bio1": "Soy desarrollador full-stack y me gusta acompañar un producto en todo su recorrido, desde la interfaz hasta las reglas de negocio y las integraciones. He trabajado en plataformas clínicas y sistemas de automatización que consultan servicios públicos y organizan documentos.",
     "bio2": "En el front-end, construyo interfaces con Vue, TypeScript y herramientas del ecosistema web. En el back-end, desarrollo APIs, reglas de negocio e integraciones con Laravel, C# y .NET, además de trabajar con bases de datos y servicios en la nube.",
     "bio3": "También participo en la investigación de problemas y la validación de entregas. Me gusta entender cómo las personas usan el producto, probar los flujos importantes y observar el comportamiento de la aplicación en producción para entregar soluciones confiables.",
     "goalTitle": "Enfoque profesional",
     "goalDescription": "Desarrollar productos web completos, combinando buenas interfaces, reglas de negocio e integraciones confiables.",
     "differentialTitle": "Visión de calidad",
     "differentialDescription": "Experiencia combinada en desarrollo, pruebas, análisis de requisitos y diagnóstico de fallas en producción.",
-    "imageAlt": "Foto de Ubirajara Filho - Desarrollador Full Stack"
+    "imageAlt": "Foto de Ubirajara Filho - Desarrollador Full-Stack"
   },
   "skills": {
     "title": "Competencias Técnicas",
@@ -51,7 +51,7 @@
     "mobileTests": "Pruebas Móviles",
     "performanceTests": "Pruebas de Performance",
     "automatedReports": "Informes Automatizados",
-    "backendDevelopment": "Desarrollo Full Stack",
+    "backendDevelopment": "Desarrollo Full-Stack",
     "automationIntegration": "Automatización e Integraciones",
     "browserAutomation": "Automatización de Navegador",
     "cloudPersistence": "Cloud y Persistencia",
@@ -273,7 +273,7 @@
       },
       {
         "company": "CPDS – Centro de Pesquisa e Desenvolvimento de Software",
-        "role": "Desarrollador(a) Full Stack – Prácticas",
+        "role": "Desarrollador(a) Full-Stack – Prácticas",
         "location": "Híbrido",
         "period": "Jul/2025 – May/2026",
         "isCurrent": false,
