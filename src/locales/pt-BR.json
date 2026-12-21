@@ -278,9 +278,9 @@
         "period": "Jul/2025 – Mai/2026",
         "isCurrent": false,
         "responsibilities": [
-          "Implementei em uma plataforma clínica o fluxo de atendimento: agenda de consultas, cadastro e ficha do paciente, registro da evolução clínica e dos procedimentos, geração e validação de documentos e assinatura digital de prontuários com histórico rastreável.",
-          "As entregas reduziram em 70% a 90% o tempo de provisionamento de usuários e em 30% a 50% o retrabalho na validação de prontuários; as regras de estoque bloquearam 100% das movimentações acima do saldo disponível, fortalecendo a confiabilidade dos módulos de atendimento e gestão.",
-          "Implementei o provisionamento com cadastro, atribuição de perfis e middleware de autorização em Laravel; a validação com interfaces reativas em Vue 3, Inertia.js, TypeScript e PrimeVue e alertas em tempo real via Laravel Echo e Pusher; e a integridade do estoque com regras na arquitetura Controller–Service–Repository, Eloquent, PostgreSQL, transações e lockForUpdate, cobrindo os fluxos com testes de interface em Cypress."
+          "Desenvolvi o fluxo de atendimento de uma plataforma clínica, com agenda de consultas, cadastro e ficha do paciente, registro da evolução clínica e dos procedimentos, além da geração, validação e assinatura digital de prontuários com histórico rastreável.",
+          "Com essas entregas, o provisionamento de usuários ficou de 70% a 90% mais rápido e o retrabalho na validação de prontuários caiu de 30% a 50%. Também implementei regras que impediram todas as movimentações de estoque acima do saldo disponível.",
+          "No cadastro de usuários, implementei a atribuição de perfis e o controle de acesso no Laravel. Para a validação de prontuários, criei telas reativas com Vue 3, Inertia.js, TypeScript e PrimeVue, além de alertas em tempo real com Laravel Echo e Pusher. No estoque, usei Eloquent, PostgreSQL e transações com lockForUpdate para evitar movimentações acima do saldo, e cobri os fluxos com testes de interface em Cypress."
         ],
         "logo": "/images/companies/cpds.png"
       }
