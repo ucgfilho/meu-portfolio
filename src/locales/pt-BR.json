@@ -273,14 +273,14 @@
       },
       {
         "company": "CPDS – Centro de Pesquisa e Desenvolvimento de Software",
-        "role": "Desenvolvedor(a) Full Stack – Estagiário",
+        "role": "Desenvolvedor Full Stack – Estagiário",
         "location": "Híbrido",
         "period": "Jul/2025 – Mai/2026",
         "isCurrent": false,
         "responsibilities": [
-          "Desenvolvi o front-end e o back-end de uma plataforma web clínica e acadêmica, cobrindo as telas e as APIs do fluxo completo de atendimento: agenda, ficha do paciente, evolução clínica, procedimentos, documentos, validação e assinatura digital com histórico e rastreabilidade.",
-          "Reduzi entre 70% e 90% o tempo de provisionamento de usuários e entre 30% e 50% o retrabalho na validação de prontuários, além de bloquear 100% das movimentações de estoque acima do saldo disponível, integrando os módulos de atendimento, usuários e estoque por meio de notificações e regras de negócio compartilhadas.",
-          "Implementei o front-end em Vue 3, Inertia.js, JavaScript, TypeScript, Vite, Tailwind CSS, PrimeVue, Flowbite e Axios, com atualizações em tempo real via Laravel Echo e Pusher, e o back-end em Laravel, PHP, Eloquent e PostgreSQL sob arquitetura Controller–Service–Repository, com migrations, middleware de permissões por perfil, transações com lockForUpdate e testes de interface com Cypress, mantendo o padrão de código com ESLint e Prettier."
+          "Implementei em uma plataforma clínica o fluxo de atendimento: agenda de consultas, cadastro e ficha do paciente, registro da evolução clínica e dos procedimentos, geração e validação de documentos e assinatura digital de prontuários com histórico rastreável.",
+          "As entregas reduziram em 70% a 90% o tempo de provisionamento de usuários e em 30% a 50% o retrabalho na validação de prontuários; as regras de estoque bloquearam 100% das movimentações acima do saldo disponível, fortalecendo a confiabilidade dos módulos de atendimento e gestão.",
+          "Implementei o provisionamento com cadastro, atribuição de perfis e middleware de autorização em Laravel; a validação com interfaces reativas em Vue 3, Inertia.js, TypeScript e PrimeVue e alertas em tempo real via Laravel Echo e Pusher; e a integridade do estoque com regras na arquitetura Controller–Service–Repository, Eloquent, PostgreSQL, transações e lockForUpdate, cobrindo os fluxos com testes de interface em Cypress."
         ],
         "logo": "/images/companies/cpds.png"
       }

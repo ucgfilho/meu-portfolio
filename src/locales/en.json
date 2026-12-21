@@ -278,9 +278,9 @@
         "period": "Jul/2025 – May/2026",
         "isCurrent": false,
         "responsibilities": [
-          "Developed the front end and back end of a clinical and academic web platform, covering the screens and APIs of the complete care workflow: scheduling, patient records, clinical notes, procedures, documents, validation, and digital signatures with history and traceability.",
-          "Reduced user provisioning time by 70% to 90% and medical-record validation rework by 30% to 50%, while blocking 100% of inventory movements above available balance by integrating the care, user, and inventory modules through notifications and shared business rules.",
-          "Implemented the front end in Vue 3, Inertia.js, JavaScript, TypeScript, Vite, Tailwind CSS, PrimeVue, Flowbite, and Axios, with real-time updates via Laravel Echo and Pusher, and the back end in Laravel, PHP, Eloquent, and PostgreSQL under a Controller–Service–Repository architecture, with migrations, role-based permission middleware, transactions with lockForUpdate, and UI tests with Cypress, maintaining code standards with ESLint and Prettier."
+          "Assisted in developing the front end and back end of a clinical and academic web platform, covering the screens and APIs of the complete care workflow: scheduling, patient records, clinical notes, procedures, documents, validation, and digital signatures with history and traceability.",
+          "Contributed to reducing user provisioning time by 70% to 90% and medical-record validation rework by 30% to 50%, and to blocking 100% of inventory movements above the available balance, by integrating the care, user, and inventory modules.",
+          "I worked on the areas behind these metrics: for user provisioning, I implemented registration with profile assignment and role-based permission middleware in Laravel, replacing manual access configuration; for medical-record validation, I built reactive screens in Vue 3, Inertia.js, TypeScript, and PrimeVue, with real-time notifications via Laravel Echo and Pusher that flag pending items and corrections to the responsible person and reduce returned records; and for inventory, I implemented business rules shared between care and inventory in the Controller–Service–Repository architecture (Eloquent and PostgreSQL), with transactions and lockForUpdate that check the balance and prevent concurrent movements above it, validating these flows with Cypress UI tests."
         ],
         "logo": "/images/companies/cpds.png"
       }
