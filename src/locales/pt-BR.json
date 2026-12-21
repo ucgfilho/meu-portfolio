@@ -273,14 +273,14 @@
       },
       {
         "company": "CPDS – Centro de Pesquisa e Desenvolvimento de Software",
-        "role": "Desenvolvedor Back-End – Estágio",
+        "role": "Desenvolvedor(a) Full Stack – Estagiário",
         "location": "Híbrido",
-        "period": "Mai/2026 – Atual",
-        "isCurrent": true,
+        "period": "Jul/2025 – Mai/2026",
+        "isCurrent": false,
         "responsibilities": [
-          "Reduzi entre 70% e 90% o tempo de provisionamento de usuários e entre 30% e 50% o retrabalho na validação de prontuários, desenvolvendo o back-end de uma plataforma clínica e acadêmica com o fluxo completo de atendimento: agenda, ficha do paciente, evolução clínica, procedimentos, documentos, validação e assinatura digital com histórico e rastreabilidade.",
-          "Bloqueei 100% das movimentações de estoque acima do saldo disponível e garanti rastreabilidade integral de assinaturas e alterações clínicas, implementando os fluxos em Laravel, PHP, Eloquent e PostgreSQL sob arquitetura Controller–Service–Repository, com migrations, relacionamentos entre entidades clínicas, middleware de permissões por perfil, transações com lockForUpdate e tratamento de concorrência.",
-          "Integrei os módulos de atendimento, usuários e estoque, implementando notificações e regras de negócio para sustentar o controle de estoque e a validação de prontuários descritos acima."
+          "Desenvolvi o front-end e o back-end de uma plataforma web clínica e acadêmica, cobrindo as telas e as APIs do fluxo completo de atendimento: agenda, ficha do paciente, evolução clínica, procedimentos, documentos, validação e assinatura digital com histórico e rastreabilidade.",
+          "Reduzi entre 70% e 90% o tempo de provisionamento de usuários e entre 30% e 50% o retrabalho na validação de prontuários, além de bloquear 100% das movimentações de estoque acima do saldo disponível, integrando os módulos de atendimento, usuários e estoque por meio de notificações e regras de negócio compartilhadas.",
+          "Implementei o front-end em Vue 3, Inertia.js, JavaScript, TypeScript, Vite, Tailwind CSS, PrimeVue, Flowbite e Axios, com atualizações em tempo real via Laravel Echo e Pusher, e o back-end em Laravel, PHP, Eloquent e PostgreSQL sob arquitetura Controller–Service–Repository, com migrations, middleware de permissões por perfil, transações com lockForUpdate e testes de interface com Cypress, mantendo o padrão de código com ESLint e Prettier."
         ],
         "logo": "/images/companies/cpds.png"
       }
