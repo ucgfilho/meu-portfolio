@@ -42,7 +42,7 @@ export const ProjectsSection = () => {
     key: ProjectKey,
     extra: Pick<
       ProjectCaseItem,
-      "technologies" | "liveUrl" | "liveLabelKey" | "repoUrl" | "hackathon"
+      "technologies" | "liveUrl" | "liveLabelKey" | "repoUrl" | "hackathonBadge"
     >,
   ): ProjectCaseItem => {
     const texts = t(`projects.${key}.modules`, {
@@ -67,12 +67,7 @@ export const ProjectsSection = () => {
     build("sigdelas", {
       technologies: ["Next.js 16", "TypeScript", "Tailwind CSS", "SQLite", "Zod", "next-intl", "Docker"],
       liveUrl: "https://sigdelas.cpds.tech/",
-      hackathon: {
-        badge: t("projects.sigdelas.badge"),
-        caption: t("projects.sigdelas.hackathonCaption"),
-        photo: `${IMG}/sigdelas/hackathon-btx-2026.webp`,
-        photoAlt: t("projects.sigdelas.hackathonPhotoAlt"),
-      },
+      hackathonBadge: t("projects.sigdelas.badge"),
     }),
     build("estudae", {
       technologies: ["React 19", "TypeScript", "Node.js", "Tailwind CSS", "SQLite", "MongoDB", "JWT", "Playwright"],

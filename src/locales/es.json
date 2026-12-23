@@ -116,8 +116,6 @@
       "description": "PWA que conecta a emprendedoras de Salvador con turistas y empresas durante el Mundial Femenino de 2027.",
       "problem": "Con el Mundial Femenino de 2027 en el Arena Fonte Nova, turistas y empresas tienen dificultades para encontrar negocios locales liderados por mujeres, sobre todo emprendedoras informales sin registro empresarial que quedan fuera de los mapas comunes. SigDelas reúne estas iniciativas en una vitrina accesible, ofrece rutas a pie validadas por la comunidad y facilita la contratación directa por empresas.",
       "solution": "Next.js 16 con Server Components, SQLite aislado por sesión de demostración, validación con Zod y panel ESG con exportación CSV.",
-      "hackathonCaption": "El equipo durante la maratón de BTX 2026.",
-      "hackathonPhotoAlt": "Equipo de SigDelas reunido durante el Hackathon Elas em Campo en BTX 2026",
       "modules": [
         {
           "title": "Vitrina",

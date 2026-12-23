@@ -21,13 +21,6 @@ export interface ProjectModuleSlide {
   image: string;
 }
 
-export interface HackathonSpotlight {
-  badge: string;
-  caption: string;
-  photo: string;
-  photoAlt: string;
-}
-
 export interface ProjectCaseItem {
   anchorId: string;
   name: string;
@@ -39,7 +32,7 @@ export interface ProjectCaseItem {
   liveLabelKey?: "livePlatform" | "firefoxAddon";
   repoUrl?: string;
   modules: ProjectModuleSlide[];
-  hackathon?: HackathonSpotlight;
+  hackathonBadge?: string;
 }
 
 interface Lightbox {
@@ -125,9 +118,9 @@ export const ProjectDossier = ({ project }: { project: ProjectCaseItem }) => {
           <p className="mt-2 text-base text-foreground/95 leading-[1.65]">
             {project.description}
           </p>
-          {project.hackathon && (
+          {project.hackathonBadge && (
             <p className="mt-3.5 status-badge border-status-online/50 bg-status-online/10">
-              <span>{project.hackathon.badge}</span>
+              <span>{project.hackathonBadge}</span>
             </p>
           )}
         </div>
@@ -307,40 +300,6 @@ export const ProjectDossier = ({ project }: { project: ProjectCaseItem }) => {
           </div>
         </div>
       </div>
-
-      {project.hackathon && (
-        <figure className="mt-8 pt-6 border-t border-border flex flex-col sm:flex-row sm:items-center gap-5">
-          <button
-            type="button"
-            onClick={(event) => {
-              lightboxTriggerRef.current = event.currentTarget;
-              setLightbox({
-                src: project.hackathon!.photo,
-                alt: project.hackathon!.photoAlt,
-                title: project.hackathon!.badge,
-                caption: project.hackathon!.caption,
-              });
-            }}
-            aria-label={t("projects.actions.expandPreview", {
-              moduleName: project.hackathon.badge,
-            })}
-            className="shrink-0 w-full sm:w-52 overflow-hidden rounded-lg border border-border-strong bg-background cursor-zoom-in"
-          >
-            <img
-              src={project.hackathon.photo}
-              alt={project.hackathon.photoAlt}
-              width={1280}
-              height={960}
-              loading="lazy"
-              decoding="async"
-              className="w-full aspect-[4/3] object-cover"
-            />
-          </button>
-          <figcaption className="text-sm sm:text-base text-foreground/90 leading-relaxed max-w-[52ch]">
-            {project.hackathon.caption}
-          </figcaption>
-        </figure>
-      )}
 
       <Dialog open={lightbox !== null} onOpenChange={(o) => !o && setLightbox(null)}>
         <DialogContent

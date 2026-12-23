@@ -90,10 +90,6 @@ describe("Portfolio Redesign — Content, Structure & Accessibility Verification
         expect(screen.getByRole("heading", {level: 3, name: ptBR.projects.sigdelas.name})).toBeInTheDocument();
         expect(screen.getByText(ptBR.projects.sigdelas.badge)).toBeInTheDocument();
         expect(screen.getByText(ptBR.projects.sigdelas.description)).toBeInTheDocument();
-        expect(screen.getByAltText(ptBR.projects.sigdelas.hackathonPhotoAlt)).toHaveAttribute(
-            "src",
-            "/images/projects/sigdelas/hackathon-btx-2026.webp",
-        );
         expect(screen.getByRole("heading", {level: 3, name: ptBR.projects.estudae.name})).toBeInTheDocument();
         expect(screen.getByText(ptBR.projects.estudae.description)).toBeInTheDocument();
         expect(screen.getByRole("heading", {level: 3, name: ptBR.projects.portdata.name})).toBeInTheDocument();

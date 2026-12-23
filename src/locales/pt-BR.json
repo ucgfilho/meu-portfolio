@@ -116,8 +116,6 @@
       "description": "PWA que conecta empreendedoras de Salvador a turistas e empresas durante a Copa Feminina de 2027.",
       "problem": "Com a Copa Feminina de 2027 na Arena Fonte Nova, turistas e empresas têm dificuldade para encontrar negócios locais liderados por mulheres, sobretudo empreendedoras informais sem CNPJ, que ficam fora dos mapas tradicionais. O SigDelas reúne essas iniciativas em uma vitrine acessível, oferece rotas a pé validadas pela comunidade e facilita a contratação direta por empresas.",
       "solution": "Next.js 16 com Server Components, SQLite isolado por sessão de demonstração, validação com Zod e painel ESG com exportação CSV.",
-      "hackathonCaption": "A equipe durante a maratona da BTX 2026.",
-      "hackathonPhotoAlt": "Equipe do SigDelas reunida durante o Hackathon Elas em Campo, na BTX 2026",
       "modules": [
         {
           "title": "Vitrine",
